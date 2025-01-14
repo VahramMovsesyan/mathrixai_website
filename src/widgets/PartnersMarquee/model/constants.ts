@@ -1,0 +1,63 @@
+import partner1 from "src/shared/assets/partner1.png";
+import partner2 from "src/shared/assets/partner2.png";
+import partner3 from "src/shared/assets/partner3.png";
+import partner4 from "src/shared/assets/partner4.png";
+import partner5 from "src/shared/assets/partner5.png";
+import partner6 from "src/shared/assets/partner6.png";
+import partner7 from "src/shared/assets/partner7.png";
+import partner8 from "src/shared/assets/partner8.png";
+import partner9 from "src/shared/assets/partner9.png";
+import partner10 from "src/shared/assets/partner10.png";
+import partner11 from "src/shared/assets/partner11.png";
+import partner12 from "src/shared/assets/partner12.png";
+
+export const partnersMarqueeData = [
+  {
+    alt: "Partner 1",
+    image: partner1,
+  },
+  {
+    alt: "Partner 2",
+    image: partner2,
+  },
+  {
+    alt: "Partner 3",
+    image: partner3,
+  },
+  {
+    alt: "Partner 4",
+    image: partner4,
+  },
+  {
+    alt: "Partner 5",
+    image: partner5,
+  },
+  {
+    alt: "Partner 6",
+    image: partner6,
+  },
+  {
+    alt: "Partner 7",
+    image: partner7,
+  },
+  {
+    alt: "Partner 8",
+    image: partner8,
+  },
+  {
+    alt: "Partner 9",
+    image: partner9,
+  },
+  {
+    alt: "Partner 10",
+    image: partner10,
+  },
+  {
+    alt: "Partner 11",
+    image: partner11,
+  },
+  {
+    alt: "Partner 12",
+    image: partner12,
+  },
+];

@@ -1,0 +1,11 @@
+@import "helpers";
+
+::-webkit-scrollbar {
+  width: pxToRem(4);
+  height: pxToRem(7);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--brown);
+  border-radius: pxToRem(5);
+}

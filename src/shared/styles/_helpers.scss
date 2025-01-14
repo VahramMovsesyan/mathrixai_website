@@ -1,0 +1,12 @@
+$font-size-base-value: 16;
+
+@function pxToRem($value) {
+  $baseFontSizeValue: $font-size-base-value;
+  $remValue: $value / $baseFontSizeValue + rem;
+
+  @return $remValue;
+};
+
+@function HexToRGB($hex) {
+  @return red($hex), green($hex), blue($hex);
+}
