@@ -1,81 +1,60 @@
 import React from "react";
-import {
-  AppBar,
-  Toolbar,
-  Typography,
-  Box,
-  IconButton,
-  Button,
-  Menu,
-  MenuItem,
-} from "@mui/material";
-import { Menu as MenuIcon } from "@mui/icons-material";
+import { Tabs, Tab, Stack } from "@mui/material";
+import { Link, useLocation } from "react-router-dom";
 
-import { pages } from "src/widgets/Header/model/constants";
+import { Logo } from "src/shared/ui";
+import { RoutePaths } from "src/app/model";
 
 export const Header: React.FC = () => {
+  const location = useLocation();
+
   return (
-    <AppBar>
-      <Toolbar disableGutters>
-        ICON
-        <Typography
-          variant="h6"
-          noWrap
-          component="a"
-          href="#app-bar-with-responsive-menu"
-          sx={{
-            mr: 2,
-            display: { xs: "none", md: "flex" },
-            fontFamily: "monospace",
-            fontWeight: 700,
-            letterSpacing: ".3rem",
-            color: "inherit",
-            textDecoration: "none",
-          }}
-        >
-          Mathrix AI
-        </Typography>
-        <Box sx={{ flexGrow: 1, display: { xs: "flex", md: "none" } }}>
-          <IconButton
-            size="large"
-            aria-label="account of current user"
-            aria-controls="menu-appbar"
-            aria-haspopup="true"
-            // onClick={handleOpenNavMenu}
-            color="inherit"
-          >
-            <MenuIcon />
-          </IconButton>
-        </Box>
-        <Typography
-          variant="h5"
-          noWrap
-          component="a"
-          href="#app-bar-with-responsive-menu"
-          sx={{
-            mr: 2,
-            display: { xs: "flex", md: "none" },
-            flexGrow: 1,
-            fontFamily: "monospace",
-            fontWeight: 700,
-            letterSpacing: ".3rem",
-            color: "inherit",
-            textDecoration: "none",
-          }}
-        >
-          LOGO
-        </Typography>
-        <Box sx={{ flexGrow: 1, display: { xs: "none", md: "flex" } }}>
-          {pages.map((page) => (
-            <Button
-              key={page.value}
-              sx={{ my: 2, color: "white", display: "block" }}
-            >
-              {page.label}
-            </Button>
-          ))}
-        </Box>
-      </Toolbar>
-    </AppBar>
+    <Stack
+      width={1}
+      direction="row"
+      justifyContent="space-between"
+      alignItems="center"
+      spacing={2}
+    >
+      <Logo />
+      <Tabs value={location.pathname}>
+        <Tab
+          label="Home"
+          value={RoutePaths.HOME}
+          to={RoutePaths.HOME}
+          component={Link}
+        />
+        <Tab
+          label="Career"
+          value={RoutePaths.CAREER}
+          to={RoutePaths.CAREER}
+          component={Link}
+        />
+        <Tab
+          label="Products"
+          value={RoutePaths.PRODUCTS}
+          to={RoutePaths.PRODUCTS}
+          component={Link}
+        />
+        <Tab
+          label="About us"
+          value={RoutePaths.ABOUT}
+          to={RoutePaths.ABOUT}
+          component={Link}
+        />
+        <Tab
+          label="Contact us"
+          value={RoutePaths.CONTACT}
+          to={RoutePaths.CONTACT}
+          component={Link}
+        />
+        <Tab
+          label="Blog"
+          value={RoutePaths.BLOG}
+          to={RoutePaths.BLOG}
+          component={Link}
+        />
+      </Tabs>
+    </Stack>
   );
 };

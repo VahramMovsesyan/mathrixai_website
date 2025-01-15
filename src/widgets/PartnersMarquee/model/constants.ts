@@ -1,15 +1,15 @@
-import partner1 from "src/shared/assets/partner1.png";
-import partner2 from "src/shared/assets/partner2.png";
-import partner3 from "src/shared/assets/partner3.png";
-import partner4 from "src/shared/assets/partner4.png";
-import partner5 from "src/shared/assets/partner5.png";
-import partner6 from "src/shared/assets/partner6.png";
-import partner7 from "src/shared/assets/partner7.png";
-import partner8 from "src/shared/assets/partner8.png";
-import partner9 from "src/shared/assets/partner9.png";
-import partner10 from "src/shared/assets/partner10.png";
-import partner11 from "src/shared/assets/partner11.png";
-import partner12 from "src/shared/assets/partner12.png";
+import partner1 from "src/shared/assets/partners/partner1.png";
+import partner2 from "src/shared/assets/partners/partner2.png";
+import partner3 from "src/shared/assets/partners/partner3.png";
+import partner4 from "src/shared/assets/partners/partner4.png";
+import partner5 from "src/shared/assets/partners/partner5.png";
+import partner6 from "src/shared/assets/partners/partner6.png";
+import partner7 from "src/shared/assets/partners/partner7.png";
+import partner8 from "src/shared/assets/partners/partner8.png";
+import partner9 from "src/shared/assets/partners/partner9.png";
+import partner10 from "src/shared/assets/partners/partner10.png";
+import partner11 from "src/shared/assets/partners/partner11.png";
+import partner12 from "src/shared/assets/partners/partner12.png";
 
 export const partnersMarqueeData = [
   {

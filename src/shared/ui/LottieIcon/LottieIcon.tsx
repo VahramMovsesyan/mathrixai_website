@@ -14,6 +14,8 @@ type LordIconProps = {
   name?: AnimationItem["name"];
   destroyName?: AnimationItem["name"];
   className?: string;
+  style?: React.CSSProperties;
+  onClick?: () => void;
 };
 
 export const LottieIcon: React.FC<LordIconProps> = (props) => {
@@ -26,6 +28,8 @@ export const LottieIcon: React.FC<LordIconProps> = (props) => {
     name,
     destroyName,
     className,
+    style = {},
+    onClick,
   } = props;
 
   const containerRef = useRef<HTMLDivElement>(null);
@@ -53,7 +57,12 @@ export const LottieIcon: React.FC<LordIconProps> = (props) => {
     <div
       ref={containerRef}
       className={className}
-      style={{ width: fullSize ? " 100%" : `${size}px`, height: `${size}px` }}
+      style={{
+        width: fullSize ? " 100%" : `${size}px`,
+        height: `${size}px`,
+        ...style,
+      }}
+      onClick={onClick}
     />
   );
 };
