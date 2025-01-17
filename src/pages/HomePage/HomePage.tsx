@@ -103,16 +103,16 @@ export const HomePage: React.FC = () => {
             icon={LottieIconNames.DYNAMIC_PRICING}
             content="A sophisticated toolkit for optimizing the pricing of outdoor advertisements. It analyzes pricing data patterns to determine the most optimal pricing strategy, resulting in your increased revenue. The toolkit allows you to identify high-potential, previously undiscovered locations for new outdoor banners. Additionally, it pinpoints existing banners that are not cost-effective, preventing financial losses for your company. Thus, our toolkit contributes to both enhanced pricing and placement of your ads."
             title="Dynamic pricing"
-            moreClick={() => {}}
-            shareClick={() => {}}
+            moreClick={() => navigate(RoutePaths.DYNAMIC_PRICING)}
+            shareClick={() => navigate(RoutePaths.DYNAMIC_PRICING)}
           />
 
           <ProductCard
             icon={LottieIconNames.SCRAPER_AGENT}
             content="An advanced web scraper, based on Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) technology, efficiently collects desired product information, analyzes relevant web pages, and finds relevant services from internet data, optimized for rapid retrieval and analysis. The scraper also summarizes key web events — ranging from local happenings to weather updates. This efficient representation is tailor-made for further AI-driven analytics, enabling deep insights and facilitating strategic decisions."
             title="Scraper agent"
-            moreClick={() => {}}
-            shareClick={() => {}}
+            moreClick={() => navigate(RoutePaths.SALES_AGENT)}
+            shareClick={() => navigate(RoutePaths.SALES_AGENT)}
           />
         </Stack>
       </Stack>

@@ -6,3 +6,5 @@ export { AboutPage } from "src/pages/AboutPage/AboutPage";
 export { ProductsPage } from "src/pages/ProductsPage/ProductsPage";
 export { SicheroPage } from "src/pages/SicheroPage/SicheroPage";
 export { SearchAgentPage } from "src/pages/SearchAgentPage/SearchAgentPage";
+export { DynamicPricingPage } from "src/pages/DynamicPricingPage/DynamicPricingPage";
+export { SalesAgentPage } from "src/pages/SalesAgentPage/SalesAgentPage";

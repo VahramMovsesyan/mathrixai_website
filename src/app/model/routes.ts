@@ -7,4 +7,6 @@ export enum RoutePaths {
   BLOG = "/blog",
   SICHERO = "/products/sichero",
   SEARCH_AGENT = "/products/search_agent",
+  DYNAMIC_PRICING = "/products/dynamic_pricing",
+  SALES_AGENT = "/products/sales_agent",
 }

@@ -71,14 +71,7 @@ export const SicheroSection: React.FC<SicheroSectionProps> = (props) => {
         },
       }}
     >
-      <img
-        src={image}
-        alt={title}
-        width="50%"
-        style={{
-          transition: "all 0.2s",
-        }}
-      />
+      <img src={image} alt={title} width="50%" />
 
       <Stack
         direction="column"
@@ -86,9 +79,6 @@ export const SicheroSection: React.FC<SicheroSectionProps> = (props) => {
         justifyContent="center"
         spacing={4}
         useFlexGap
-        sx={{
-          transition: "all 0.2s",
-        }}
       >
         <Typography variant="h5" color={blueGrey[700]}>
           {title}

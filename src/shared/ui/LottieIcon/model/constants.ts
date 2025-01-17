@@ -12,6 +12,16 @@ import blog from "./icons/blog.json";
 import about_us from "./icons/about_us.json";
 import products from "./icons/products.json";
 import search_agent_page from "./icons/search_agent_page.json";
+import coins from "./icons/coins.json";
+import trolley from "./icons/trolley.json";
+import dynamic_pricing_page from "./icons/dynamic_pricing_page.json";
+import location from "./icons/location.json";
+import circle from "./icons/circle.json";
+import earth from "./icons/earth.json";
+import sales_agent_page from "./icons/sales_agent_page.json";
+import document from "./icons/document.json";
+import layers from "./icons/layers.json";
+import bar_charts from "./icons/bar_charts.json";
 
 export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.CIRCULAR_GRADIENT]: circular_gradient,
@@ -26,4 +36,14 @@ export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.ABOUT_US]: about_us,
   [LottieIconNames.PRODUCTS]: products,
   [LottieIconNames.SEARCH_AGENT_PAGE]: search_agent_page,
+  [LottieIconNames.COINS]: coins,
+  [LottieIconNames.TROLLEY]: trolley,
+  [LottieIconNames.DYNAMIC_PRICING_PAGE]: dynamic_pricing_page,
+  [LottieIconNames.LOCATION]: location,
+  [LottieIconNames.CIRCLE]: circle,
+  [LottieIconNames.EARTH]: earth,
+  [LottieIconNames.SALES_AGENT_PAGE]: sales_agent_page,
+  [LottieIconNames.DOCUMENT]: document,
+  [LottieIconNames.LAYERS]: layers,
+  [LottieIconNames.BAR_CHARTS]: bar_charts,
 };

@@ -12,7 +12,9 @@ export const Header: React.FC = () => {
   const value = useMemo(() => {
     if (
       equals(location.pathname, RoutePaths.SICHERO) ||
-      equals(location.pathname, RoutePaths.SEARCH_AGENT)
+      equals(location.pathname, RoutePaths.SEARCH_AGENT) ||
+      equals(location.pathname, RoutePaths.DYNAMIC_PRICING) ||
+      equals(location.pathname, RoutePaths.SALES_AGENT)
     ) {
       return RoutePaths.PRODUCTS;
     }

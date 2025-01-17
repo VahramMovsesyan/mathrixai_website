@@ -8,8 +8,10 @@ import {
   BlogPage,
   CareerPage,
   ContactPage,
+  DynamicPricingPage,
   HomePage,
   ProductsPage,
+  SalesAgentPage,
   SearchAgentPage,
   SicheroPage,
 } from "src/pages";
@@ -26,6 +28,9 @@ const theme = createTheme({
     },
     warning: {
       main: "#d32d7d",
+    },
+    info: {
+      main: "#fafafa",
     },
   },
 });
@@ -45,6 +50,11 @@ export const App: React.FC = () => {
           <Route element={<BlogPage />} path={RoutePaths.BLOG} />
           <Route element={<SicheroPage />} path={RoutePaths.SICHERO} />
           <Route element={<SearchAgentPage />} path={RoutePaths.SEARCH_AGENT} />
+          <Route
+            element={<DynamicPricingPage />}
+            path={RoutePaths.DYNAMIC_PRICING}
+          />
+          <Route element={<SalesAgentPage />} path={RoutePaths.SALES_AGENT} />
         </Route>
       </Routes>
     </ThemeProvider>
