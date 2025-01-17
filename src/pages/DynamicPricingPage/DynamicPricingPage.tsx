@@ -9,6 +9,7 @@ import { ProductCard } from "src/widgets/ProductCard";
 export const DynamicPricingPage: React.FC = () => {
   return (
     <PageContainer
+      hidden
       mainComponent={
         <>
           <Stack
@@ -49,6 +50,7 @@ export const DynamicPricingPage: React.FC = () => {
             style={{
               position: "absolute",
               height: "calc(100% - 180px)",
+              transform: "translateX(150px)",
               top: 0,
               right: 0,
             }}

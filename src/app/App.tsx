@@ -1,5 +1,5 @@
-import React from "react";
-import { Route, Routes } from "react-router-dom";
+import React, { useEffect } from "react";
+import { Route, Routes, useLocation } from "react-router-dom";
 import { createTheme, ThemeProvider } from "@mui/material";
 
 import { RoutePaths } from "src/app/model";
@@ -37,6 +37,11 @@ const theme = createTheme({
 
 export const App: React.FC = () => {
   // useInit();
+  const { pathname } = useLocation();
+
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [pathname]);
 
   return (
     <ThemeProvider theme={theme}>

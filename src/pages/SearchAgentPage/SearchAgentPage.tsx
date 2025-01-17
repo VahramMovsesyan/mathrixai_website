@@ -11,6 +11,7 @@ import search_agent2 from "src/shared/assets/search_agent/search_agent2.png";
 export const SearchAgentPage: React.FC = () => {
   return (
     <PageContainer
+      hidden
       mainComponent={
         <>
           <Stack
@@ -55,6 +56,7 @@ export const SearchAgentPage: React.FC = () => {
             style={{
               position: "absolute",
               height: "calc(100% - 180px)",
+              transform: "translateX(150px)",
               top: 0,
               right: 0,
             }}

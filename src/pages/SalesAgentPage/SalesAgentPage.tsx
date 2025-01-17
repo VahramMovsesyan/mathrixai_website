@@ -10,6 +10,7 @@ import sales_agent from "src/shared/assets/sales_agent.png";
 export const SalesAgentPage: React.FC = () => {
   return (
     <PageContainer
+      hidden
       mainComponent={
         <>
           <Stack
@@ -50,6 +51,7 @@ export const SalesAgentPage: React.FC = () => {
             style={{
               position: "absolute",
               height: "calc(100% - 180px)",
+              transform: "translateX(150px)",
               top: 0,
               right: 0,
             }}

@@ -11,17 +11,22 @@ import { blueGrey } from "@mui/material/colors";
 
 import { LottieIcon } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
+import { share } from "src/shared/utils";
 
 type ProductCardProps = {
   icon: LottieIconNames;
   title: React.ReactNode;
   content: React.ReactNode;
   moreClick?: () => void;
-  shareClick?: () => void;
+  shareContent?: string;
 };
 
 export const ProductCard: React.FC<ProductCardProps> = (props) => {
-  const { title, icon, content, shareClick, moreClick } = props;
+  const { title, icon, content, shareContent, moreClick } = props;
+
+  const shareClick = () => {
+    share(shareContent);
+  };
 
   return (
     <Card
@@ -30,6 +35,7 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
       }}
     >
       <CardActionArea
+        onClick={moreClick}
         sx={{
           display: "flex",
           flexDirection: "column",
@@ -59,7 +65,7 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
         </CardContent>
       </CardActionArea>
       <CardActions>
-        {shareClick && (
+        {shareContent && (
           <Button size="small" onClick={shareClick}>
             Share
           </Button>

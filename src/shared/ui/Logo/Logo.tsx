@@ -1,10 +1,13 @@
 import React from "react";
 import { Stack, Typography } from "@mui/material";
-import { blueGrey } from "@mui/material/colors";
+import { useNavigate } from "react-router-dom";
+
+import { RoutePaths } from "src/app/model";
 
 import logoImg from "../../assets/logo.png";
 
 export const Logo: React.FC = () => {
+  const navigate = useNavigate();
   return (
     <Stack
       direction="row"
@@ -14,6 +17,7 @@ export const Logo: React.FC = () => {
       sx={{
         cursor: "pointer",
       }}
+      onClick={() => navigate(RoutePaths.HOME)}
     >
       <img src={logoImg} alt="Mathrix Ai" width={40} height={40} />
       <Stack

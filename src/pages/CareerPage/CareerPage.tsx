@@ -9,6 +9,7 @@ import { VacancyItem } from "src/widgets/VacancionItem";
 export const CareerPage: React.FC = () => {
   return (
     <PageContainer
+      hidden
       mainComponent={
         <>
           <Stack
@@ -50,6 +51,7 @@ export const CareerPage: React.FC = () => {
             style={{
               position: "absolute",
               height: "calc(100% - 180px)",
+              transform: "translateX(150px)",
               top: 0,
               right: 0,
             }}

@@ -6,12 +6,13 @@ import { ScrollArrow } from "src/features";
 type PageContainerProps = {
   mainComponent: React.ReactNode;
   containerSX?: SxProps;
+  hidden?: boolean;
 };
 
 export const PageContainer: React.FC<PropsWithChildren<PageContainerProps>> = (
   props,
 ) => {
-  const { mainComponent, children, containerSX } = props;
+  const { mainComponent, children, containerSX, hidden } = props;
 
   return (
     <Container maxWidth={false} sx={containerSX}>
@@ -33,6 +34,9 @@ export const PageContainer: React.FC<PropsWithChildren<PageContainerProps>> = (
           alignItems="center"
           useFlexGap
           marginTop={4}
+          sx={{
+            overflowX: hidden ? "hidden" : "visible",
+          }}
         >
           {mainComponent}
 
