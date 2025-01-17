@@ -10,4 +10,5 @@ export enum LottieIconNames {
   BLOG,
   ABOUT_US,
   PRODUCTS,
+  SEARCH_AGENT_PAGE,
 }

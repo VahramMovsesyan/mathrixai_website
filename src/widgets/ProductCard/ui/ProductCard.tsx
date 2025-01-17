@@ -16,10 +16,12 @@ type ProductCardProps = {
   icon: LottieIconNames;
   title: React.ReactNode;
   content: React.ReactNode;
+  moreClick: () => void;
+  shareClick: () => void;
 };
 
 export const ProductCard: React.FC<ProductCardProps> = (props) => {
-  const { title, icon, content } = props;
+  const { title, icon, content, shareClick, moreClick } = props;
 
   return (
     <Card
@@ -57,8 +59,12 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
         </CardContent>
       </CardActionArea>
       <CardActions>
-        <Button size="small">Share</Button>
-        <Button size="small">Learn More</Button>
+        <Button size="small" onClick={shareClick}>
+          Share
+        </Button>
+        <Button size="small" onClick={moreClick}>
+          Learn More
+        </Button>
       </CardActions>
     </Card>
   );

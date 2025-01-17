@@ -16,7 +16,6 @@ export const Dashboard: React.FC = () => {
       alignItems="center"
       spacing={8}
       bgcolor="#fafafa"
-      overflow="auto"
       useFlexGap
     >
       <Container maxWidth={false}>
@@ -25,9 +24,9 @@ export const Dashboard: React.FC = () => {
 
       <Outlet />
 
-      <Container maxWidth="lg">
+      <Stack width={1} direction="row" maxWidth="lg">
         <ContactWidget />
-      </Container>
+      </Stack>
 
       <Footer />
     </Stack>

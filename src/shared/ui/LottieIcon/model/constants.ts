@@ -11,6 +11,7 @@ import contact from "./icons/contact.json";
 import blog from "./icons/blog.json";
 import about_us from "./icons/about_us.json";
 import products from "./icons/products.json";
+import search_agent_page from "./icons/search_agent_page.json";
 
 export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.CIRCULAR_GRADIENT]: circular_gradient,
@@ -24,4 +25,5 @@ export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.BLOG]: blog,
   [LottieIconNames.ABOUT_US]: about_us,
   [LottieIconNames.PRODUCTS]: products,
+  [LottieIconNames.SEARCH_AGENT_PAGE]: search_agent_page,
 };

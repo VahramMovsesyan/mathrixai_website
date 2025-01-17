@@ -6,7 +6,7 @@ import { LottieIconNames } from "src/shared/config";
 export const ScrollArrow: React.FC = () => {
   const scrollDown = () => {
     window.scrollBy({
-      top: window.innerHeight,
+      top: window.innerHeight - 92,
       behavior: "smooth",
     });
   };

@@ -30,9 +30,19 @@ export const ContactCard: React.FC<ProductCardProps> = (props) => {
         flexDirection: "column",
         alignItems: "center",
         justifyContent: "center",
+        background: "transparent",
+        boxShadow: "none",
       }}
     >
-      <CardMedia component="img" height="300" image={image} alt={fullName} />
+      <CardMedia
+        component="img"
+        height="300"
+        image={image}
+        alt={fullName}
+        sx={{
+          borderRadius: 4,
+        }}
+      />
       <CardContent
         sx={{
           display: "flex",

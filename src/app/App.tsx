@@ -10,6 +10,8 @@ import {
   ContactPage,
   HomePage,
   ProductsPage,
+  SearchAgentPage,
+  SicheroPage,
 } from "src/pages";
 
 import { Dashboard } from "./ui/Dashboard";
@@ -41,6 +43,8 @@ export const App: React.FC = () => {
           <Route element={<AboutPage />} path={RoutePaths.ABOUT} />
           <Route element={<ContactPage />} path={RoutePaths.CONTACT} />
           <Route element={<BlogPage />} path={RoutePaths.BLOG} />
+          <Route element={<SicheroPage />} path={RoutePaths.SICHERO} />
+          <Route element={<SearchAgentPage />} path={RoutePaths.SEARCH_AGENT} />
         </Route>
       </Routes>
     </ThemeProvider>

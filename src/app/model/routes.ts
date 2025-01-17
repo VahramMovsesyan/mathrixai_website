@@ -5,4 +5,6 @@ export enum RoutePaths {
   ABOUT = "/about",
   CONTACT = "/contact",
   BLOG = "/blog",
+  SICHERO = "/products/sichero",
+  SEARCH_AGENT = "/products/search_agent",
 }
