@@ -1,0 +1,29 @@
+export enum LottieIconNames {
+  CIRCULAR_GRADIENT,
+  DYNAMIC_PRICING,
+  SCRAPER_AGENT,
+  SEARCH_AGENT,
+  SICHERO,
+  CAREER,
+  ARROW_DOWN,
+  CONTACT,
+  BLOG,
+  ABOUT_US,
+  PRODUCTS,
+  SEARCH_AGENT_PAGE,
+  COINS,
+  TROLLEY,
+  DYNAMIC_PRICING_PAGE,
+  LOCATION,
+  CIRCLE,
+  EARTH,
+  SALES_AGENT_PAGE,
+  DOCUMENT,
+  LAYERS,
+  BAR_CHARTS,
+}
+
+export enum Locales {
+  DE = "de",
+  EN = "en",
+}

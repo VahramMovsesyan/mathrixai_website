@@ -1,0 +1,12 @@
+export enum RoutePaths {
+  HOME = "/",
+  CAREER = "/career",
+  PRODUCTS = "/products",
+  ABOUT = "/about",
+  CONTACT = "/contact",
+  BLOG = "/blog",
+  SICHERO = "/products/sichero",
+  SEARCH_AGENT = "/products/search_agent",
+  DYNAMIC_PRICING = "/products/dynamic_pricing",
+  SALES_AGENT = "/products/sales_agent",
+}

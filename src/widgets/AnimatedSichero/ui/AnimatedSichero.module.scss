@@ -1,0 +1,46 @@
+.container {
+  overflow-x: hidden;
+}
+
+.container > .image:nth-child(1) {
+  transform: translateX(0);
+  animation: fromLeft 2s linear alternate;
+}
+
+.container > .image:nth-child(2) {
+  align-self: flex-start;
+  transform: translateY(0);
+  animation: fromTop 1s linear alternate;
+}
+
+.container > .image:nth-child(3) {
+  transform: translateX(0);
+  animation: fromRight 1.5s linear alternate;
+}
+
+@keyframes fromTop {
+  0%{
+    transform: translateY(-100%);
+  }
+  100%{
+    transform: translateY(0);
+  }
+}
+
+@keyframes fromLeft {
+  0%{
+    transform: translateX(-100%);
+  }
+  100%{
+    transform: translateX(0);
+  }
+}
+
+@keyframes fromRight {
+  0%{
+    transform: translateX(100%);
+  }
+  100%{
+    transform: translateX(0);
+  }
+}
