@@ -8,6 +8,7 @@ import {
   Typography,
 } from "@mui/material";
 import { blueGrey } from "@mui/material/colors";
+import { FormattedMessage } from "react-intl";
 
 import { LottieIcon } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
@@ -32,6 +33,10 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
     <Card
       sx={{
         flex: 1,
+        display: "flex",
+        flexDirection: "column",
+        justifyContent: "space-between",
+        backgroundColor: "rgba(255,255,255,0.2)",
       }}
     >
       <CardActionArea
@@ -67,12 +72,15 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
       <CardActions>
         {shareContent && (
           <Button size="small" onClick={shareClick}>
-            Share
+            <FormattedMessage id="productCard.share" defaultMessage="Share" />
           </Button>
         )}
         {moreClick && (
           <Button size="small" onClick={moreClick}>
-            Learn More
+            <FormattedMessage
+              id="productCard.learnMore"
+              defaultMessage="Learn More"
+            />
           </Button>
         )}
       </CardActions>

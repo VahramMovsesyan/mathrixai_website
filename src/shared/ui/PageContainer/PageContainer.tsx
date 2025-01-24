@@ -35,7 +35,7 @@ export const PageContainer: React.FC<PropsWithChildren<PageContainerProps>> = (
           useFlexGap
           marginTop={4}
           sx={{
-            overflowX: hidden ? "hidden" : "visible",
+            overflow: hidden ? "hidden" : "visible",
           }}
         >
           {mainComponent}

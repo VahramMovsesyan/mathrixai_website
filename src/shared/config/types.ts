@@ -22,3 +22,8 @@ export enum LottieIconNames {
   LAYERS,
   BAR_CHARTS,
 }
+
+export enum Locales {
+  DE = "de",
+  EN = "en",
+}

@@ -1,0 +1,22 @@
+{
+  "header.tabs.home": "Heim",
+  "header.tabs.career": "Karriere",
+  "header.tabs.products": "Produkte",
+  "header.tabs.aboutUs": "Über uns",
+  "header.tabs.contactUs": "Kontaktieren Sie uns",
+  "header.tabs.blog": "Der Blog",
+  "home.bigText": "Stärken Sie Ihr Unternehmen {nl} mit unseren KI-Lösungen",
+  "home.subText": "Erhalten Sie im Handumdrehen eine personalisierte, betriebsbereite Lösung {nl} ohne führende KI-Experten.",
+  "global.ourProducts": "Unsere Produkte",
+  "global.contactUs": "Kontaktieren Sie uns",
+  "global.sichero": "SICHERO",
+  "global.searchAgent": "Suche {nl}Agent",
+  "global.dynamicPricing": "Dynamische {nl}Preisgestaltung",
+  "global.scraperAgent": "Scraper {nl}Agent",
+  "productCard.share": "Aktie",
+  "productCard.learnMore": "Mehr erfahren",
+  "productCard.about.sichero": "SICHERO ist ein intelligenter Sehassistent, der älteren Menschen hilft, unabhängig und sicher in ihren eigenen Wohnungen zu leben. Es handelt sich um einen Minicomputer, der mit Kameras und künstlicher Intelligenz ausgestattet ist, die Aktivitäten der Benutzer überwacht, Stürze vorhersagt und bei Bedarf ein SOS an eine Krankenschwester sendet. Er ist nicht invasiv und verwendet nur Kamerasensoren, ohne Benutzerdaten zu speichern. Mit SICHERO können ältere Menschen sicher in ihren eigenen Wohnungen leben, Pflegekosten sparen und unabhängiger werden. Darüber hinaus verwenden unsere Präventionsalgorithmen Techniken des maschinellen Lernens, um künftigen Krankheiten vorzubeugen.",
+  "productCard.about.searchAgent": "Eine fortschrittliche Suchmaschine, die das Einkaufserlebnis verbessern soll, insbesondere wenn der Benutzer sich nicht sicher ist, wie das gesuchte Produkt genau heißt. Durch eine einfache Produktbeschreibung verwendet unsere Suchmaschine moderne Large Language Models (LLMs) und Retrieval-Augmented Generation (RAG)-Methoden, um das gewünschte Produkt genau zu identifizieren und Ihnen zu präsentieren. Diese Integration eines hochmodernen Suchagenten gewährleistet eine effektive Optimierung Ihrer Produktsuche und macht das Einkaufen effizient und zufriedenstellend.",
+  "productCard.about.dynamicPricing": "Ein ausgeklügeltes Toolkit zur Optimierung der Preise für Außenwerbung. Es analysiert Preisdatenmuster, um die optimale Preisstrategie zu ermitteln, die zu höheren Einnahmen führt. Mit dem Toolkit können Sie bisher unentdeckte Standorte mit hohem Potenzial für neue Außenbanner identifizieren. Darüber hinaus werden vorhandene Banner identifiziert, die nicht kosteneffizient sind, und so finanzielle Verluste für Ihr Unternehmen vermieden. Somit trägt unser Toolkit sowohl zu einer besseren Preisgestaltung als auch zur besseren Platzierung Ihrer Anzeigen bei.",
+  "productCard.about.scraperAgent": "Ein fortschrittlicher Web Scraper, der auf Large Language Models (LLMs) und Retrieval-Augmented Generation (RAG)-Technologie basiert, sammelt effizient gewünschte Produktinformationen, analysiert relevante Webseiten und findet relevante Dienste aus Internetdaten, optimiert für schnelles Abrufen und Analysieren. Der Scraper fasst auch wichtige Web-Ereignisse zusammen – von lokalen Ereignissen bis hin zu Wetterberichten. Diese effiziente Darstellung ist maßgeschneidert für weitere KI-gesteuerte Analysen, ermöglicht tiefe Einblicke und erleichtert strategische Entscheidungen."
+}

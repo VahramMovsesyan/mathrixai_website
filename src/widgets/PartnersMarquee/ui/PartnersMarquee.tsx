@@ -7,12 +7,13 @@ export const PartnersMarquee: React.FC = () => {
   return (
     <Marquee
       style={{
-        background: "white",
+        background: "transparent",
         padding: "12px 0",
         flexShrink: 0,
         overflowY: "hidden",
       }}
       gradient
+      gradientColor="#fafafa"
       pauseOnHover
     >
       {partnersMarqueeData.map((data) => {
@@ -25,7 +26,7 @@ export const PartnersMarquee: React.FC = () => {
             style={{
               objectFit: "contain",
               mixBlendMode: "multiply",
-              margin: "0 16px",
+              margin: "0 32px",
             }}
           />
         );
