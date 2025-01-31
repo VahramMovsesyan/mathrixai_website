@@ -17,6 +17,7 @@ import {
   SicheroPage,
 } from "src/pages";
 import { useTranslations } from "src/app/hooks";
+import { generateId } from "src/shared/utils";
 
 import { theme } from "./model/theme";
 import { Dashboard } from "./ui/Dashboard";

@@ -1,1 +1,0 @@
-export * as socketModel from "./model";

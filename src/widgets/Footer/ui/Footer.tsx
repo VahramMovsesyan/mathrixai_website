@@ -1,10 +1,12 @@
 import React from "react";
 import { IconButton, Link, Stack, Typography } from "@mui/material";
 import { blueGrey } from "@mui/material/colors";
-import { Facebook, Instagram, LinkedIn, Twitter } from "@mui/icons-material";
 import moment from "moment";
 
 import mapImage from "src/shared/assets/world_map.png";
+
+import { mediaLinksData } from "../model/constants";
+import { mediaLinkClick } from "../utils/mediaLinkClick";
 
 export const Footer: React.FC = () => {
   return (
@@ -123,18 +125,16 @@ export const Footer: React.FC = () => {
           </Typography>
 
           <Stack direction="row" spacing={1}>
-            <IconButton size="small" color="info">
-              <Instagram />
-            </IconButton>
-            <IconButton size="small" color="info">
-              <Facebook />
-            </IconButton>
-            <IconButton size="small" color="info">
-              <LinkedIn />
-            </IconButton>
-            <IconButton size="small" color="info">
-              <Twitter />
-            </IconButton>
+            {mediaLinksData.map((linkData) => (
+              <IconButton
+                key={linkData.link}
+                size="small"
+                color="info"
+                onClick={() => mediaLinkClick(linkData.link)}
+              >
+                {linkData.icon}
+              </IconButton>
+            ))}
           </Stack>
         </Stack>
       </Stack>
