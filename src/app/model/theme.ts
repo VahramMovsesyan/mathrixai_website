@@ -13,6 +13,7 @@ export const theme = createTheme({
     },
     info: {
       main: "#fafafa",
+      dark: "#eceff1",
     },
   },
 });

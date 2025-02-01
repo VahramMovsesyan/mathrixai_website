@@ -8,3 +8,4 @@ export { SicheroPage } from "src/pages/SicheroPage/SicheroPage";
 export { SearchAgentPage } from "src/pages/SearchAgentPage/SearchAgentPage";
 export { DynamicPricingPage } from "src/pages/DynamicPricingPage/DynamicPricingPage";
 export { SalesAgentPage } from "src/pages/SalesAgentPage/SalesAgentPage";
+export { AboutCareerPage } from "src/pages/AboutCareerPage/AboutCareerPage";

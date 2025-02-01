@@ -5,8 +5,12 @@ import { blueGrey, grey } from "@mui/material/colors";
 import { LottieIcon, PageContainer } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
 import { VacancyItem } from "src/widgets/VacancionItem";
+import { useAppSelector } from "src/shared/hooks";
+import { careersModel } from "src/entities/careers";
 
 export const CareerPage: React.FC = () => {
+  const careers = useAppSelector(careersModel.selectors.selectCareers);
+
   return (
     <PageContainer
       hidden
@@ -88,17 +92,12 @@ export const CareerPage: React.FC = () => {
       </Typography>
 
       <Stack width={1} direction="column" gap={2} maxWidth="lg">
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
+        {careers.map((career) => (
+          <React.Fragment key={career.id}>
+            <VacancyItem career={career} />
+            <Divider component="div" />
+          </React.Fragment>
+        ))}
       </Stack>
     </PageContainer>
   );

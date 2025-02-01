@@ -2,7 +2,11 @@ import { Method } from "axios";
 
 import { axiosInstance } from "../model";
 
-export const handleFetch = async <T>(url: string, method: Method, data?: T) => {
+export const handleFetch = async <T, RT>(
+  url: string,
+  method: Method,
+  data?: T,
+): Promise<RT> => {
   try {
     const response = await axiosInstance({
       method,

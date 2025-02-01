@@ -27,3 +27,20 @@ export enum Locales {
   DE = "de",
   EN = "en",
 }
+
+export enum EmploymentTypes {
+  FULL_TIME = "Full time",
+  HALF_TIME = "Half time",
+  CONTACT = "Contact",
+  REMOTE = "Remote",
+}
+
+export type CareerType = {
+  id: string;
+  title: string;
+  responsibilities: string[];
+  requirements: string[];
+  employmentType: EmploymentTypes;
+  location: string;
+  deadline: string;
+};

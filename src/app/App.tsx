@@ -5,6 +5,7 @@ import { IntlProvider } from "react-intl";
 
 import { RoutePaths } from "src/app/model";
 import {
+  AboutCareerPage,
   AboutPage,
   BlogPage,
   CareerPage,
@@ -17,13 +18,11 @@ import {
   SicheroPage,
 } from "src/pages";
 import { useTranslations } from "src/app/hooks";
-import { generateId } from "src/shared/utils";
 
 import { theme } from "./model/theme";
 import { Dashboard } from "./ui/Dashboard";
 
 export const App: React.FC = () => {
-  // useInit();
   const { pathname } = useLocation();
   const { locale, messages } = useTranslations();
 
@@ -53,6 +52,8 @@ export const App: React.FC = () => {
             />
             <Route element={<SalesAgentPage />} path={RoutePaths.SALES_AGENT} />
           </Route>
+
+          <Route element={<AboutCareerPage />} path={RoutePaths.ABOUT_CAREER} />
         </Routes>
       </ThemeProvider>
     </IntlProvider>
