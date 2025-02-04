@@ -1,9 +1,10 @@
 {
   "files": {
     "main.css": "/static/css/main.a8f6f352.css",
-    "main.js": "/static/js/main.abbd04c5.js",
+    "main.js": "/static/js/main.981a2d2a.js",
     "static/media/sichero4.png": "/static/media/sichero4.b1efba2f0a9e31b8534e.png",
     "static/media/sichero8.png": "/static/media/sichero8.9401bc957ca092d02555.png",
+    "static/media/search_agent1.png": "/static/media/search_agent1.41c2dcfbd02459d0642f.png",
     "static/media/sichero7.png": "/static/media/sichero7.55052cd488d067ab66ee.png",
     "static/media/sichero9.png": "/static/media/sichero9.2539c67040bf76ac6be6.png",
     "static/media/sichero10.png": "/static/media/sichero10.bdf76de34d61185f02fd.png",
@@ -12,6 +13,7 @@
     "static/media/Montserratarm-Bold.otf": "/static/media/Montserratarm-Bold.2733913afd5dde28d49e.otf",
     "static/media/Montserratarm-Light.otf": "/static/media/Montserratarm-Light.5aeadeac62599fbeaca3.otf",
     "static/media/Montserratarm-ExtraLight.otf": "/static/media/Montserratarm-ExtraLight.45ce171108961d4acacf.otf",
+    "static/media/sales_agent.png": "/static/media/sales_agent.7c714a2515df979951bd.png",
     "static/media/sichero6.png": "/static/media/sichero6.b637d2a410b218da8325.png",
     "static/media/executive_officer.png": "/static/media/executive_officer.b3b264463473cf35b844.png",
     "static/media/marketing_officer.png": "/static/media/marketing_officer.1af7504ef5e0a75cdb4a.png",
@@ -21,15 +23,26 @@
     "static/media/dementia.png": "/static/media/dementia.b577b012cff73ab459d3.png",
     "static/media/sichero3.png": "/static/media/sichero3.6e10c55a9ab828ef5a6a.png",
     "static/media/logo.png": "/static/media/logo.70cc7caf3e3fc2fdedd5.png",
+    "static/media/search_agent2.png": "/static/media/search_agent2.43d6caa2f9caca421bdb.png",
     "static/media/sichero2.png": "/static/media/sichero2.e1bd59c76dd093f27dcc.png",
     "static/media/parkinson.png": "/static/media/parkinson.6ff10ea022d45d36d201.png",
+    "static/media/partner12.png": "/static/media/partner12.01fab3c844035d8e8b39.png",
+    "static/media/partner4.png": "/static/media/partner4.fa8b196464c8bac660a5.png",
     "static/media/world_map.png": "/static/media/world_map.b067d63dd16d2378dd16.png",
+    "static/media/partner9.svg": "/static/media/partner9.5c553206e5886cc4337fd7530aa4bb2d.svg",
+    "static/media/partner2.svg": "/static/media/partner2.a19ee1f89e4219c14a1946c56063a4cd.svg",
+    "static/media/partner5.svg": "/static/media/partner5.e9df309c76c0b2af8bc66c0035280b97.svg",
+    "static/media/partner8.svg": "/static/media/partner8.2c20dcfe7f4f8447b89086981a099e4d.svg",
+    "static/media/partner7.svg": "/static/media/partner7.00430dad8e880824f3a467232006c96c.svg",
+    "static/media/partner11.svg": "/static/media/partner11.33419968407793c3aeba401e822be8b2.svg",
+    "static/media/partner10.svg": "/static/media/partner10.cfe25538a533ef3d43cd017cad26efab.svg",
+    "static/media/partner6.webp": "/static/media/partner6.8f4b7caf8aae1a955cd1.webp",
     "index.html": "/index.html",
     "main.a8f6f352.css.map": "/static/css/main.a8f6f352.css.map",
-    "main.abbd04c5.js.map": "/static/js/main.abbd04c5.js.map"
+    "main.981a2d2a.js.map": "/static/js/main.981a2d2a.js.map"
   },
   "entrypoints": [
     "static/css/main.a8f6f352.css",
-    "static/js/main.abbd04c5.js"
+    "static/js/main.981a2d2a.js"
   ]
 }
