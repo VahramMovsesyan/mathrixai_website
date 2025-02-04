@@ -2,3 +2,4 @@ export { Logo } from "./Logo/Logo";
 export { Dialog } from "./Dialog/Dialog";
 export { LottieIcon } from "./LottieIcon/LottieIcon";
 export { PageContainer } from "./PageContainer/PageContainer";
+export { Dropzone } from "./Dropzone/Dropzone";

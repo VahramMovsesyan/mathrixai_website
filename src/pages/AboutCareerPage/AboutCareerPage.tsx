@@ -9,6 +9,7 @@ import { CareerType } from "src/shared/config";
 import { Logo } from "src/shared/ui";
 import { RoutePaths } from "src/app/model";
 import { URL_PATH } from "src/shared/model";
+import { CareerApplyModal } from "src/widgets/CareerApplyForm";
 
 export const AboutCareerPage: React.FC = () => {
   const params = useParams();
@@ -131,9 +132,7 @@ export const AboutCareerPage: React.FC = () => {
             bgcolor="info.main"
             flexShrink={0}
           >
-            <Button variant="contained" size="small">
-              Apply for this job
-            </Button>
+            <CareerApplyModal />
 
             <Divider
               component="div"
