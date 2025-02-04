@@ -1,0 +1,17 @@
+{
+  "compilerOptions": {
+    "baseUrl": "..",
+    "paths": {
+      "src/*": ["src/*"]
+    },
+    "jsx": "react-jsx",
+    "lib": ["ESNext", "DOM"],
+    "esModuleInterop": true,
+    "resolveJsonModule": true,
+    "noImplicitAny": true,
+    "sourceMap": true
+  },
+  "includes": ["./src/externals.d.ts"],
+  "include": ["src","frontend/src/**/*.ts", "frontend/src/**/*.tsx"],
+  "exclude": ["./node_modules"]
+}
