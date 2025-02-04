@@ -1,0 +1,35 @@
+{
+  "files": {
+    "main.css": "/static/css/main.a8f6f352.css",
+    "main.js": "/static/js/main.abbd04c5.js",
+    "static/media/sichero4.png": "/static/media/sichero4.b1efba2f0a9e31b8534e.png",
+    "static/media/sichero8.png": "/static/media/sichero8.9401bc957ca092d02555.png",
+    "static/media/sichero7.png": "/static/media/sichero7.55052cd488d067ab66ee.png",
+    "static/media/sichero9.png": "/static/media/sichero9.2539c67040bf76ac6be6.png",
+    "static/media/sichero10.png": "/static/media/sichero10.bdf76de34d61185f02fd.png",
+    "static/media/sichero5.png": "/static/media/sichero5.872f5f470d06014fd257.png",
+    "static/media/Montserratarm-SemiBold.otf": "/static/media/Montserratarm-SemiBold.d08059a6b831354c2276.otf",
+    "static/media/Montserratarm-Bold.otf": "/static/media/Montserratarm-Bold.2733913afd5dde28d49e.otf",
+    "static/media/Montserratarm-Light.otf": "/static/media/Montserratarm-Light.5aeadeac62599fbeaca3.otf",
+    "static/media/Montserratarm-ExtraLight.otf": "/static/media/Montserratarm-ExtraLight.45ce171108961d4acacf.otf",
+    "static/media/sichero6.png": "/static/media/sichero6.b637d2a410b218da8325.png",
+    "static/media/executive_officer.png": "/static/media/executive_officer.b3b264463473cf35b844.png",
+    "static/media/marketing_officer.png": "/static/media/marketing_officer.1af7504ef5e0a75cdb4a.png",
+    "static/media/sichero1.png": "/static/media/sichero1.449eb8fda3391ee575c7.png",
+    "static/media/sichero11.png": "/static/media/sichero11.31d81af15d89a72f395d.png",
+    "static/media/technology_officer.png": "/static/media/technology_officer.d4480ed9664cb17f16e3.png",
+    "static/media/dementia.png": "/static/media/dementia.b577b012cff73ab459d3.png",
+    "static/media/sichero3.png": "/static/media/sichero3.6e10c55a9ab828ef5a6a.png",
+    "static/media/logo.png": "/static/media/logo.70cc7caf3e3fc2fdedd5.png",
+    "static/media/sichero2.png": "/static/media/sichero2.e1bd59c76dd093f27dcc.png",
+    "static/media/parkinson.png": "/static/media/parkinson.6ff10ea022d45d36d201.png",
+    "static/media/world_map.png": "/static/media/world_map.b067d63dd16d2378dd16.png",
+    "index.html": "/index.html",
+    "main.a8f6f352.css.map": "/static/css/main.a8f6f352.css.map",
+    "main.abbd04c5.js.map": "/static/js/main.abbd04c5.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a8f6f352.css",
+    "static/js/main.abbd04c5.js"
+  ]
+}
