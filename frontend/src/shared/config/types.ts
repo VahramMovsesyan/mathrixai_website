@@ -45,6 +45,14 @@ export type CareerType = {
   deadline: string;
 };
 
+export type BlogType = {
+  id: string;
+  title: string;
+  date: string;
+  description: string;
+  image: string;
+};
+
 export type SelectOptionType<T> = {
   label: string;
   value: T;

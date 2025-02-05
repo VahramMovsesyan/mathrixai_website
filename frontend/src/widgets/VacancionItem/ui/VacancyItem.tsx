@@ -21,8 +21,6 @@ export const VacancyItem: React.FC<VacancyItemProps> = (props) => {
     navigate(path);
   };
 
-  console.log(career.employmentType);
-
   return (
     <Stack
       width={1}

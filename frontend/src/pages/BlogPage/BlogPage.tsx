@@ -1,11 +1,16 @@
 import React from "react";
-import { Stack, Typography } from "@mui/material";
+import { Grid2, Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
 import { LottieIcon, PageContainer } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
+import { useAppSelector } from "src/shared/hooks";
+import { blogsModel } from "src/entities/blogs";
+import { BlogItem } from "src/widgets/BlogItem";
 
 export const BlogPage: React.FC = () => {
+  const blogs = useAppSelector(blogsModel.selectors.selectBlogs);
+
   return (
     <PageContainer
       hidden
@@ -55,6 +60,17 @@ export const BlogPage: React.FC = () => {
           />
         </>
       }
-    ></PageContainer>
+    >
+      <Grid2
+        container
+        maxWidth="lg"
+        columns={{ lg: 2, md: 2, sm: 2 }}
+        spacing={4}
+      >
+        {blogs.map((blog) => (
+          <BlogItem key={blog.id} blog={blog} />
+        ))}
+      </Grid2>
+    </PageContainer>
   );
 };
