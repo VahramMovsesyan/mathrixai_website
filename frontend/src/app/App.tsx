@@ -6,7 +6,10 @@ import { IntlProvider } from "react-intl";
 import { RoutePaths } from "src/app/model";
 import {
   AboutCareerPage,
-  AboutPage, AddCareerPage,
+  AboutPage,
+  AddBlogPage,
+  AddCareerPage,
+  AdminPage,
   BlogPage,
   CareerPage,
   ContactPage,
@@ -54,8 +57,9 @@ export const App: React.FC = () => {
           </Route>
 
           <Route element={<AboutCareerPage />} path={RoutePaths.ABOUT_CAREER} />
+          <Route element={<AdminPage />} path={RoutePaths.ADMIN} />
           <Route element={<AddCareerPage />} path={RoutePaths.ADD_CAREER} />
-
+          <Route element={<AddBlogPage />} path={RoutePaths.ADD_BLOG} />
         </Routes>
       </ThemeProvider>
     </IntlProvider>

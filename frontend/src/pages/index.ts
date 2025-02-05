@@ -10,3 +10,5 @@ export { DynamicPricingPage } from "src/pages/DynamicPricingPage/DynamicPricingP
 export { SalesAgentPage } from "src/pages/SalesAgentPage/SalesAgentPage";
 export { AboutCareerPage } from "src/pages/AboutCareerPage/AboutCareerPage";
 export { AddCareerPage } from "src/pages/AddCareerPage/AddCareerPage";
+export { AddBlogPage } from "src/pages/AddBlogPage/AddBlogPage";
+export { AdminPage } from "src/pages/AdminPage/AdminPage";
