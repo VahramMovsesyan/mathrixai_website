@@ -1,19 +1,28 @@
-import React from "react";
-import { useDropzone } from "react-dropzone";
+import React, { useCallback } from "react";
+import { FileWithPath, useDropzone } from "react-dropzone";
 import { Button, Stack, Typography } from "@mui/material";
 import { FileUpload, InsertDriveFile } from "@mui/icons-material";
 
 type DropzoneProps = {
   uploadTitle?: string;
   emptyTitle?: string;
+  onChange?: (file: File) => void;
 };
 
 export const Dropzone: React.FC<DropzoneProps> = (props) => {
-  const { uploadTitle = "Upload file", emptyTitle = "No file selected" } =
-    props;
+  const {
+    uploadTitle = "Upload file",
+    emptyTitle = "No file selected",
+    onChange,
+  } = props;
+
+  const onDrop = useCallback((acceptedFiles: FileWithPath[]) => {
+    onChange(acceptedFiles[0]);
+  }, []);
 
   const { getRootProps, getInputProps, acceptedFiles } = useDropzone({
     maxFiles: 1,
+    onDrop,
   });
 
   return (

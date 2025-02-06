@@ -19,7 +19,7 @@ export const BlogItem: React.FC<BlogItemProps> = (props) => {
       alignItems="flex-start"
       gap={1}
     >
-      <img src={blog.image} alt={blog.title} width="100%" />
+      <img src={blog.imagePath} alt={blog.title} width="100%" />
 
       <Typography variant="h6" fontWeight="bold">
         {blog.title}
@@ -29,7 +29,17 @@ export const BlogItem: React.FC<BlogItemProps> = (props) => {
         {blog.date}
       </Typography>
 
-      <Typography variant="subtitle1" fontWeight="400">
+      <Typography
+        variant="subtitle1"
+        fontWeight="400"
+        sx={{
+          display: "-webkit-box",
+          WebkitLineClamp: 2,
+          WebkitBoxOrient: "vertical",
+          overflow: "hidden",
+          textOverflow: "ellipsis",
+        }}
+      >
         {blog.description}
       </Typography>
 

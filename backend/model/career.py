@@ -1,8 +1,6 @@
 import uuid
-from flask_sqlalchemy import SQLAlchemy
 from ..config.enums import EmploymentTypes
-
-db = SQLAlchemy()
+from ..database.database import db
 
 class CareerModel(db.Model):
   __tablename__ = 'careers'

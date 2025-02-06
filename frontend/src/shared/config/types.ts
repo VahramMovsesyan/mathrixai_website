@@ -50,7 +50,8 @@ export type BlogType = {
   title: string;
   date: string;
   description: string;
-  image: string;
+  image?: File;
+  imagePath?: string;
 };
 
 export type SelectOptionType<T> = {

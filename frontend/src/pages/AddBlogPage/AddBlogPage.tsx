@@ -19,7 +19,7 @@ export const AddBlogPage: React.FC = () => {
     dispatch(blogsModel.actions.changeNewBlog(data));
   };
 
-  const handleAddCareer = () => {
+  const handleAddBlog = () => {
     dispatch(blogsModel.thunks.createBlog());
   };
 
@@ -53,7 +53,7 @@ export const AddBlogPage: React.FC = () => {
           onChange={(event) => handleChange({ title: event.target.value })}
         />
 
-        <Dropzone uploadTitle="Upload blog image" />
+        <Dropzone uploadTitle="Upload blog image" onChange={(image) => handleChange({image: image}) } />
 
         <TextField
           size="small"
@@ -76,7 +76,7 @@ export const AddBlogPage: React.FC = () => {
           sx={{
             alignItems: "flex-end",
           }}
-          onClick={handleAddCareer}
+          onClick={handleAddBlog}
         >
           Add blog
         </LoadingButton>

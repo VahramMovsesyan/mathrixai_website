@@ -1,15 +1,20 @@
-import React from "react";
+import React, { useLayoutEffect } from "react";
 import { Grid2, Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
 import { LottieIcon, PageContainer } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
-import { useAppSelector } from "src/shared/hooks";
+import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { blogsModel } from "src/entities/blogs";
 import { BlogItem } from "src/widgets/BlogItem";
 
 export const BlogPage: React.FC = () => {
+  const dispatch = useAppDispatch();
   const blogs = useAppSelector(blogsModel.selectors.selectBlogs);
+
+  useLayoutEffect(() => {
+    dispatch(blogsModel.thunks.getBlogs());
+  }, []);
 
   return (
     <PageContainer
