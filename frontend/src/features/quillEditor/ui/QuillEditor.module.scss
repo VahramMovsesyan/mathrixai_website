@@ -1,0 +1,21 @@
+.quill {
+  display: flex;
+  flex-direction: column-reverse;
+
+  & > div:nth-child(2) {
+    border: none;
+    min-height: 200px;
+    max-height: 200px;
+    overflow-y: auto;
+  }
+
+  & > div:nth-child(1) {
+    border: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+
+    & .ql-picker-label {
+      z-index: 1 !important;
+    }
+  }
+}
+

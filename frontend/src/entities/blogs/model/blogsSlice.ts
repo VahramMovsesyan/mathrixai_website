@@ -4,7 +4,7 @@ import { BlogType } from "src/shared/config";
 
 import { initialState } from "../config/constants";
 
-import { getBlogs } from "./blogsSlice.thunks";
+import { createBlog, getBlogs } from "./blogsSlice.thunks";
 
 const blogsSlice = createSlice({
   name: "blogs",
@@ -30,6 +30,24 @@ const blogsSlice = createSlice({
       getBlogs.fulfilled,
       (state, action: PayloadAction<BlogType[]>) => {
         state.blogs = action.payload;
+        state.error = "";
+        state.isLoading = false;
+      },
+    );
+
+    builder.addCase(createBlog.rejected, (state, action) => {
+      state.isLoading = false;
+      state.error = action.error.message;
+    });
+    builder.addCase(createBlog.pending, (state) => {
+      state.error = "";
+      state.isLoading = true;
+    });
+    builder.addCase(
+      createBlog.fulfilled,
+      (state, action: PayloadAction<BlogType>) => {
+        console.log(action.payload);
+        state.blogs = [...state.blogs, action.payload];
         state.error = "";
         state.isLoading = false;
       },

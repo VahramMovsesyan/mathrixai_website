@@ -1,7 +1,8 @@
 import React from "react";
-import { Container, Stack, TextField } from "@mui/material";
+import { Button, Container, Stack, TextField, Typography } from "@mui/material";
 import { LoadingButton } from "@mui/lab";
 import moment from "moment";
+import { Add } from "@mui/icons-material";
 
 import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { blogsModel } from "src/entities/blogs";
@@ -38,27 +39,37 @@ export const AddBlogPage: React.FC = () => {
         width={1}
         direction="column"
         justifyContent="center"
+        alignItems="center"
         spacing={2}
         useFlexGap
         padding={2}
         borderRadius={3}
         sx={{
-          backgroundColor: "primary.light",
+          backgroundColor: "info.main",
         }}
       >
         <TextField
           size="small"
           label="Title"
           value={title}
+          fullWidth
           onChange={(event) => handleChange({ title: event.target.value })}
         />
 
-        <Dropzone uploadTitle="Upload blog image" onChange={(image) => handleChange({image: image}) } />
+        <Dropzone
+          uploadTitle="Upload blog image"
+          onChange={(image) => handleChange({ image: image })}
+          sx={{ alignSelf: "flex-start" }}
+        />
 
         <TextField
           size="small"
+          fullWidth
           label="Description"
           value={description}
+          multiline
+          minRows={8}
+          maxRows={8}
           onChange={(event) =>
             handleChange({ description: event.target.value })
           }
@@ -69,13 +80,19 @@ export const AddBlogPage: React.FC = () => {
           onChange={(value) =>
             handleChange({ date: value.format("MMMM dd, yyyy") })
           }
+          sx={{ width: 1 }}
         />
+
+        <Button variant="outlined" endIcon={<Add />} size="small">
+          Create Section
+        </Button>
 
         <LoadingButton
           variant="contained"
           sx={{
             alignItems: "flex-end",
           }}
+          fullWidth
           onClick={handleAddBlog}
         >
           Add blog

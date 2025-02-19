@@ -4,11 +4,15 @@ import { setupListeners } from "@reduxjs/toolkit/dist/query";
 import localesReducer from "src/entities/locales/model/localesSlice";
 import careersReducer from "src/entities/careers/model/careersSlice";
 import blogsReducer from "src/entities/blogs/model/blogsSlice";
+import contactReducer from "src/entities/contact/model/contactSlice";
+import modalReducer from "src/entities/modal/model/modalSlice";
 
 const appReducer = combineReducers({
   locales: localesReducer,
   careers: careersReducer,
   blogs: blogsReducer,
+  contact: contactReducer,
+  modal: modalReducer,
 });
 
 const rootReducer = (

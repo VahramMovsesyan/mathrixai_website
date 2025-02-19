@@ -10,7 +10,7 @@ from ..database.database import db
 blog_bp = Blueprint("blog_bp", __name__)
 
 UPLOAD_FOLDER = os.path.join(os.getcwd(), "backend/uploads/blog")  # Convert to absolute path
-ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "gif"}
+ALLOWED_EXTENSIONS = {"png", "jpg", "jpeg", "gif", "webp"}
 
 blog_schema = BlogSchema()
 blogs_schema = BlogSchema(many=True)

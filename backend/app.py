@@ -1,11 +1,17 @@
+import os
+import sys
+
+PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
+sys.path.insert(0, PROJECT_ROOT)
+
 from flask import Flask
 from flask_cors import CORS
 from flask_marshmallow import Marshmallow
 
-from .database.database import db
+from backend.database.database import db
 
-from .routes.blog import blog_bp
-from .routes.career import career_bp
+from backend.routes.blog import blog_bp
+from backend.routes.career import career_bp
 
 app = Flask(__name__)
 app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'

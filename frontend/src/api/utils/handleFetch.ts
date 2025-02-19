@@ -19,10 +19,6 @@ export const handleFetch = async <T, RT>(
       return response.data;
     }
   } catch (error) {
-    if (error?.response?.data?.error) {
-      return error?.response?.data;
-    }
-
-    return error;
+    throw new Error(error);
   }
 };

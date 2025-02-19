@@ -17,7 +17,7 @@ export const getBlogs = createAsyncThunk<BlogType[]>(
   },
 );
 
-export const createBlog = createAsyncThunk<BlogType[]>(
+export const createBlog = createAsyncThunk<BlogType>(
   "blogs/createBlog",
   async (_, { getState }) => {
     const state = getState() as RootState;
@@ -29,12 +29,10 @@ export const createBlog = createAsyncThunk<BlogType[]>(
     formData.append("description", newBlog.description);
     if (newBlog.image) formData.append("image", newBlog.image);
 
-    const response = await handleFetch<FormData, { success: BlogType[] }>(
+    return await handleFetch<FormData, BlogType>(
       endPoints.blogs,
       "POST",
       formData,
     );
-
-    return response.success;
   },
 );

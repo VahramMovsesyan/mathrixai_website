@@ -1,12 +1,13 @@
 import React, { useCallback } from "react";
 import { FileWithPath, useDropzone } from "react-dropzone";
-import { Button, Stack, Typography } from "@mui/material";
+import { Button, Stack, SxProps, Typography } from "@mui/material";
 import { FileUpload, InsertDriveFile } from "@mui/icons-material";
 
 type DropzoneProps = {
   uploadTitle?: string;
   emptyTitle?: string;
   onChange?: (file: File) => void;
+  sx?: SxProps;
 };
 
 export const Dropzone: React.FC<DropzoneProps> = (props) => {
@@ -14,6 +15,7 @@ export const Dropzone: React.FC<DropzoneProps> = (props) => {
     uploadTitle = "Upload file",
     emptyTitle = "No file selected",
     onChange,
+    sx = {},
   } = props;
 
   const onDrop = useCallback((acceptedFiles: FileWithPath[]) => {
@@ -26,7 +28,7 @@ export const Dropzone: React.FC<DropzoneProps> = (props) => {
   });
 
   return (
-    <Stack direction="row" alignItems="center" spacing={2}>
+    <Stack direction="row" alignItems="center" spacing={2} sx={sx}>
       <Button
         {...getRootProps()}
         variant="outlined"
@@ -45,11 +47,10 @@ export const Dropzone: React.FC<DropzoneProps> = (props) => {
             color: "primary.dark",
           }}
         />
-        {!acceptedFiles.length && (
-          <Typography variant="subtitle2" color="primary.dark">
-            {emptyTitle}
-          </Typography>
-        )}
+
+        <Typography variant="subtitle2" color="primary.dark">
+          {acceptedFiles.length ? acceptedFiles[0].name : emptyTitle}
+        </Typography>
       </Stack>
     </Stack>
   );

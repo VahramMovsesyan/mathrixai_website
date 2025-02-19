@@ -4,3 +4,4 @@ flask_sqlalchemy
 flask_marshmallow
 marshmallow_enum
 marshmallow-sqlalchem
+smtplib
