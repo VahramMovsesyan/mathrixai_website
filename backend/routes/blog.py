@@ -1,4 +1,5 @@
 import os
+import json
 
 from flask import Blueprint, request, jsonify, send_from_directory
 from werkzeug.utils import secure_filename
@@ -26,6 +27,9 @@ def add_blog():
   title = request.form.get("title")
   date = request.form.get("date")
   description = request.form.get("description")
+  section = request.form.get("section")
+
+  tags = json.loads(request.form.get("tags"))
 
   image = request.files.get("image") if "image" in request.files else None
   file_name = None
@@ -39,6 +43,8 @@ def add_blog():
     date=date,
     description=description,
     image=file_name,
+    section=section,
+    tags=tags,
   )
 
   db.session.add(new_blog)
@@ -56,7 +62,9 @@ def get_blogs():
       "title": blog.title,
       "date": blog.date,
       "description": blog.description,
-      "imagePath": f"http://localhost:5111/api/blog-images/{blog.image}" if blog.image else None
+      "imagePath": f"http://localhost:5111/api/blog-images/{blog.image}" if blog.image else None,
+      "section": blog.section,
+      "tags": blog.tags
     }
     for blog in all_blogs
   ]

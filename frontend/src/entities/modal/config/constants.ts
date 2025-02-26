@@ -1,5 +1,11 @@
+import { ModalIDs } from "src/shared/config";
+
 export const initialState: {
-  open: boolean;
+  [ModalIDs.SECTION_CREATION_MODAL]: {
+    open: boolean;
+  };
 } = {
-  open: false,
+  [ModalIDs.SECTION_CREATION_MODAL]: {
+    open: false,
+  },
 };

@@ -13,8 +13,14 @@ from backend.database.database import db
 from backend.routes.blog import blog_bp
 from backend.routes.career import career_bp
 
-app = Flask(__name__)
-app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///database.db'
+INSTANCE_FOLDER = os.path.join(PROJECT_ROOT, "backend", "instance")
+os.makedirs(INSTANCE_FOLDER, exist_ok=True)
+
+app = Flask(__name__, instance_path=INSTANCE_FOLDER)
+
+DB_PATH = os.path.join(app.instance_path, "database.db")
+
+app.config['SQLALCHEMY_DATABASE_URI'] = f'sqlite:///{DB_PATH}'
 app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
 db.init_app(app)

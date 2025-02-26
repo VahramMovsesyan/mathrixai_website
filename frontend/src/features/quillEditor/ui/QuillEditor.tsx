@@ -8,6 +8,7 @@ type QuillEditorProps = {
   value: string;
   onChange: (value: string) => void;
   defaultValue?: string;
+  style?: React.CSSProperties;
 };
 
 const modules = {
@@ -25,10 +26,13 @@ const modules = {
     ["clean"],
     ["undo"],
   ],
+  clipboard: {
+    matchVisual: false,
+  },
 };
 
 export const QuillEditor: React.FC<QuillEditorProps> = (props) => {
-  const { value, onChange, defaultValue = "" } = props;
+  const { value, onChange, defaultValue = "", style = {} } = props;
 
   return (
     <ReactQuill
@@ -37,6 +41,7 @@ export const QuillEditor: React.FC<QuillEditorProps> = (props) => {
       modules={modules}
       onChange={onChange}
       className={styles.quill}
+      style={style}
     />
   );
 };

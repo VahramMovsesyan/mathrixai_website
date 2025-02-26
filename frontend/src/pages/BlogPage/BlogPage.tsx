@@ -8,6 +8,8 @@ import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { blogsModel } from "src/entities/blogs";
 import { BlogItem } from "src/widgets/BlogItem";
 
+import "react-quill-new/dist/quill.snow.css";
+
 export const BlogPage: React.FC = () => {
   const dispatch = useAppDispatch();
   const blogs = useAppSelector(blogsModel.selectors.selectBlogs);

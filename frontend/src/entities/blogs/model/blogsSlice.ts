@@ -13,9 +13,6 @@ const blogsSlice = createSlice({
     changeNewBlog: (state, action: PayloadAction<Partial<BlogType>>) => {
       state.newBlog = { ...state.newBlog, ...action.payload };
     },
-    addCareer: (state) => {
-      state.blogs = [...state.blogs, state.newBlog];
-    },
   },
   extraReducers: (builder) => {
     builder.addCase(getBlogs.rejected, (state, action) => {

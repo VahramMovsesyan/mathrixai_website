@@ -1,5 +1,6 @@
 import uuid
 from ..database.database import db
+from sqlalchemy.dialects.postgresql import JSON
 
 
 class BlogModel(db.Model):
@@ -9,5 +10,7 @@ class BlogModel(db.Model):
   title = db.Column(db.String(100), nullable=False)
   description = db.Column(db.String(1000), nullable=False)
   date = db.Column(db.String, nullable=False)
-  image = db.Column(db.String(255), nullable=True)
-  imagePath = db.Column(db.String(255), nullable=True)
+  image = db.Column(db.String(), nullable=True)
+  imagePath = db.Column(db.String(), nullable=True)
+  section = db.Column(db.String(), nullable=True)
+  tags = db.Column(JSON, nullable=True)

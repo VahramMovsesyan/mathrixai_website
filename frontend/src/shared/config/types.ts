@@ -35,6 +35,10 @@ export enum EmploymentTypes {
   REMOTE,
 }
 
+export enum ModalIDs {
+  SECTION_CREATION_MODAL = "sectionCreationModal",
+}
+
 export type CareerType = {
   id: string;
   title: string;
@@ -50,8 +54,10 @@ export type BlogType = {
   title: string;
   date: string;
   description: string;
+  tags: string[];
   image?: File;
   imagePath?: string;
+  section?: string;
 };
 
 export type SelectOptionType<T> = {

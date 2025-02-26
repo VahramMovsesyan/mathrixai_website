@@ -1,5 +1,6 @@
 import { RootState } from "src/app/model/store";
+import { ModalIDs } from "src/shared/config";
 
-export const selectModalState = (state: RootState) => {
-  return state.modal.open;
+export const selectModalByID = (state: RootState, id: ModalIDs) => {
+  return state.modal[id];
 };

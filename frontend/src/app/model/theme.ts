@@ -2,7 +2,7 @@ import { createTheme } from "@mui/material";
 
 export const theme = createTheme({
   typography: {
-    fontFamily: '"Helvetica Neue"',
+    fontFamily: "Sparkasse, Arial, sans-serif",
   },
   palette: {
     primary: {

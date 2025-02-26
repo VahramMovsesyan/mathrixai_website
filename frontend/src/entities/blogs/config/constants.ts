@@ -8,6 +8,7 @@ export const newBlogMock: BlogType = {
   description: "",
   image: null,
   imagePath: "",
+  tags: [],
 };
 
 export const initialState: {

@@ -9,6 +9,7 @@ export { SearchAgentPage } from "src/pages/SearchAgentPage/SearchAgentPage";
 export { DynamicPricingPage } from "src/pages/DynamicPricingPage/DynamicPricingPage";
 export { SalesAgentPage } from "src/pages/SalesAgentPage/SalesAgentPage";
 export { AboutCareerPage } from "src/pages/AboutCareerPage/AboutCareerPage";
+export { AboutBlogPage } from "src/pages/AboutBlogPage/AboutBlogPage";
 export { AddCareerPage } from "src/pages/AddCareerPage/AddCareerPage";
 export { AddBlogPage } from "src/pages/AddBlogPage/AddBlogPage";
 export { AdminPage } from "src/pages/AdminPage/AdminPage";

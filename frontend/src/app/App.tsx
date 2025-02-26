@@ -5,6 +5,7 @@ import { IntlProvider } from "react-intl";
 
 import { RoutePaths } from "src/app/model";
 import {
+  AboutBlogPage,
   AboutCareerPage,
   AboutPage,
   AddBlogPage,
@@ -24,6 +25,7 @@ import { useTranslations } from "src/app/hooks";
 
 import { theme } from "./model/theme";
 import { Dashboard } from "./ui/Dashboard";
+import { ModalWidgets } from "./ui/ModalWidgets";
 
 export const App: React.FC = () => {
   const { pathname } = useLocation();
@@ -57,10 +59,13 @@ export const App: React.FC = () => {
           </Route>
 
           <Route element={<AboutCareerPage />} path={RoutePaths.ABOUT_CAREER} />
+          <Route element={<AboutBlogPage />} path={RoutePaths.ABOUT_BLOG} />
           <Route element={<AdminPage />} path={RoutePaths.ADMIN} />
           <Route element={<AddCareerPage />} path={RoutePaths.ADD_CAREER} />
           <Route element={<AddBlogPage />} path={RoutePaths.ADD_BLOG} />
         </Routes>
+
+        <ModalWidgets />
       </ThemeProvider>
     </IntlProvider>
   );

@@ -27,6 +27,9 @@ export const createBlog = createAsyncThunk<BlogType>(
     formData.append("title", newBlog.title);
     formData.append("date", newBlog.date);
     formData.append("description", newBlog.description);
+    formData.append("section", newBlog.section);
+    formData.append("tags", JSON.stringify(newBlog.tags));
+
     if (newBlog.image) formData.append("image", newBlog.image);
 
     return await handleFetch<FormData, BlogType>(

@@ -1,7 +1,9 @@
 import React from "react";
 import { Button, Grid2, Typography } from "@mui/material";
+import { useNavigate } from "react-router-dom";
 
 import { BlogType } from "src/shared/config";
+import { RoutePaths } from "src/app/model";
 
 type BlogItemProps = {
   blog: BlogType;
@@ -9,6 +11,13 @@ type BlogItemProps = {
 
 export const BlogItem: React.FC<BlogItemProps> = (props) => {
   const { blog } = props;
+  const navigate = useNavigate();
+
+  const handleApply = () => {
+    const path = `${RoutePaths.BLOG}/${blog.id}`;
+
+    navigate(path);
+  };
 
   return (
     <Grid2
@@ -47,6 +56,7 @@ export const BlogItem: React.FC<BlogItemProps> = (props) => {
         variant="contained"
         size="small"
         color="primary"
+        onClick={handleApply}
         sx={{
           alignSelf: "center",
         }}

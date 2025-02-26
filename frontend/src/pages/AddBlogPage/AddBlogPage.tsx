@@ -1,18 +1,20 @@
 import React from "react";
-import { Button, Container, Stack, TextField, Typography } from "@mui/material";
+import { Button, Container, Stack, TextField } from "@mui/material";
 import { LoadingButton } from "@mui/lab";
 import moment from "moment";
-import { Add } from "@mui/icons-material";
+import { Add, Edit } from "@mui/icons-material";
 
 import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { blogsModel } from "src/entities/blogs";
-import { BlogType } from "src/shared/config";
+import { modalModel } from "src/entities/modal";
+import { BlogType, ModalIDs } from "src/shared/config";
 import { DatePicker, Dropzone } from "src/shared/ui";
+import { TagsAutocomplete } from "src/features/tagsAutocomplete";
 
 export const AddBlogPage: React.FC = () => {
   const dispatch = useAppDispatch();
 
-  const { title, description, date } = useAppSelector(
+  const { title, description, date, section, tags } = useAppSelector(
     blogsModel.selectors.selectNewBlog,
   );
 
@@ -22,6 +24,10 @@ export const AddBlogPage: React.FC = () => {
 
   const handleAddBlog = () => {
     dispatch(blogsModel.thunks.createBlog());
+  };
+
+  const handleCreateSection = () => {
+    dispatch(modalModel.actions.openModal(ModalIDs.SECTION_CREATION_MODAL));
   };
 
   return (
@@ -83,20 +89,42 @@ export const AddBlogPage: React.FC = () => {
           sx={{ width: 1 }}
         />
 
-        <Button variant="outlined" endIcon={<Add />} size="small">
-          Create Section
-        </Button>
-
-        <LoadingButton
-          variant="contained"
-          sx={{
-            alignItems: "flex-end",
+        <TagsAutocomplete
+          tags={tags}
+          onChange={(value) => {
+            handleChange({ tags: value });
           }}
-          fullWidth
-          onClick={handleAddBlog}
+        />
+
+        <Stack
+          width={1}
+          direction="row"
+          justifyContent="center"
+          alignItems="center"
+          spacing={2}
         >
-          Add blog
-        </LoadingButton>
+          <Button
+            variant="outlined"
+            endIcon={section ? <Edit /> : <Add />}
+            fullWidth
+            size="small"
+            onClick={handleCreateSection}
+          >
+            {section ? "Edit section" : "Create Section"}
+          </Button>
+
+          <LoadingButton
+            variant="contained"
+            sx={{
+              alignItems: "flex-end",
+            }}
+            fullWidth
+            size="small"
+            onClick={handleAddBlog}
+          >
+            Add blog
+          </LoadingButton>
+        </Stack>
       </Stack>
     </Container>
   );
