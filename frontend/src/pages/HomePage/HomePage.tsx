@@ -91,9 +91,19 @@ export const HomePage: React.FC = () => {
         <Stack
           direction="row"
           spacing={2}
+          useFlexGap
           flexWrap="wrap"
           justifyContent="center"
           maxWidth="lg"
+          sx={{
+            flex: 4,
+            "& > *": {
+              minWidth: {
+                md: "",
+              },
+              flex: 2,
+            },
+          }}
         >
           <ProductCard
             icon={LottieIconNames.SICHERO}

@@ -21,6 +21,7 @@ export enum LottieIconNames {
   DOCUMENT,
   LAYERS,
   BAR_CHARTS,
+  PRIVACY_POLICY,
 }
 
 export enum Locales {

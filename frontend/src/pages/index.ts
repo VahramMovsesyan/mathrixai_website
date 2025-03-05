@@ -13,3 +13,4 @@ export { AboutBlogPage } from "src/pages/AboutBlogPage/AboutBlogPage";
 export { AddCareerPage } from "src/pages/AddCareerPage/AddCareerPage";
 export { AddBlogPage } from "src/pages/AddBlogPage/AddBlogPage";
 export { AdminPage } from "src/pages/AdminPage/AdminPage";
+export { PrivacyPolicyPage } from "src/pages/PrivacyPolicyPage/PrivacyPolicyPage";

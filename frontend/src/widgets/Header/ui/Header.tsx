@@ -1,40 +1,24 @@
-import React, { useMemo } from "react";
+import React from "react";
 import {
-  Tabs,
-  Tab,
   Stack,
   AppBar,
   Select,
   SelectChangeEvent,
   MenuItem,
 } from "@mui/material";
-import { Link, useLocation } from "react-router-dom";
 import { equals } from "ramda";
 
 import { Logo } from "src/shared/ui";
-import { RoutePaths } from "src/app/model";
 import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { localesModel } from "src/entities/locales";
 import { Locales } from "src/shared/config";
+import { Navbar } from "src/widgets/Header/ui/Navbar/Navbar";
 
-import { locales, pages } from "../model/constants";
+import { locales } from "../model/constants";
 
 export const Header: React.FC = () => {
-  const location = useLocation();
   const dispatch = useAppDispatch();
   const locale = useAppSelector(localesModel.selectors.selectLocale);
-
-  const tabValue = useMemo(() => {
-    if (
-      equals(location.pathname, RoutePaths.SICHERO) ||
-      equals(location.pathname, RoutePaths.SEARCH_AGENT) ||
-      equals(location.pathname, RoutePaths.DYNAMIC_PRICING) ||
-      equals(location.pathname, RoutePaths.SALES_AGENT)
-    ) {
-      return RoutePaths.PRODUCTS;
-    }
-    return location.pathname;
-  }, [location.pathname]);
 
   const handleChangeLocale = (event: SelectChangeEvent<Locales>) => {
     const { value } = event.target;
@@ -55,24 +39,11 @@ export const Header: React.FC = () => {
         justifyContent="space-between"
         alignItems="center"
         spacing={2}
+        useFlexGap
       >
         <Logo />
-        <Tabs
-          value={tabValue}
-          sx={{
-            alignSelf: "flex-end",
-          }}
-        >
-          {pages.map((page) => (
-            <Tab
-              key={page.value}
-              label={page.label}
-              value={page.value}
-              to={page.value}
-              component={Link}
-            />
-          ))}
-        </Tabs>
+
+        <Navbar />
 
         <Select
           value={locale}

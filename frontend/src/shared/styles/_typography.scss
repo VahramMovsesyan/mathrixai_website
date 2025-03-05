@@ -1,4 +1,4 @@
-@import "helpers";
+@use "helpers";
 
 @mixin h1-typography($weight: 700) {
   font-size: pxToRem(56);

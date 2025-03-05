@@ -43,7 +43,6 @@ const blogsSlice = createSlice({
     builder.addCase(
       createBlog.fulfilled,
       (state, action: PayloadAction<BlogType>) => {
-        console.log(action.payload);
         state.blogs = [...state.blogs, action.payload];
         state.error = "";
         state.isLoading = false;

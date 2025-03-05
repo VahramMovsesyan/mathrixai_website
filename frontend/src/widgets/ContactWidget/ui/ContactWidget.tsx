@@ -23,7 +23,20 @@ export const ContactWidget: React.FC = () => {
       >
         Contact us
       </Typography>
-      <Stack width={1} direction="row" gap={4}>
+      <Stack
+        width={1}
+        direction="row"
+        gap={4}
+        sx={{
+          alignItems: {
+            xs: "center",
+          },
+          flexDirection: {
+            xs: "column",
+            md: "row",
+          },
+        }}
+      >
         <GoogleMap />
         <ContactForm />
       </Stack>

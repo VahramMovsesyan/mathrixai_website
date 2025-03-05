@@ -14,4 +14,5 @@ export enum RoutePaths {
   ADMIN = "/d1388814-a99c-44c0-a5da-f070efda9705",
   ADD_CAREER = "/d1388814-a99c-44c0-a5da-f070efda9705/career",
   ADD_BLOG = "/d1388814-a99c-44c0-a5da-f070efda9705/blog",
+  PRIVACY_POLICY = "/privacy_policy",
 }

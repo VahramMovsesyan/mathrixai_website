@@ -30,7 +30,17 @@ export const ContactForm = () => {
   };
 
   return (
-    <Stack width={0.6} direction="column" alignItems="center" spacing={2}>
+    <Stack
+      width={0.6}
+      direction="column"
+      alignItems="center"
+      spacing={2}
+      sx={{
+        width: {
+          xs: 1,
+        },
+      }}
+    >
       <Stack width={1} direction="row" alignItems="flex-end">
         <Person color="primary" sx={{ mr: 1, my: 0.5 }} />
         <TextField

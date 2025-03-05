@@ -26,6 +26,7 @@ export const ContactCard: React.FC<ProductCardProps> = (props) => {
     <Card
       sx={{
         flex: 1,
+        minWidth: 0.3,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",
