@@ -20,10 +20,14 @@ export const sendMessage = createAsyncThunk<void>(
         fullName: string;
       },
       { success: BlogType[] }
-    >(endPoints.blogs, "POST", {
-      email,
-      message,
-      fullName,
+    >({
+      url: endPoints.blogs,
+      method: "POST",
+      data: {
+        email,
+        message,
+        fullName,
+      },
     });
   },
 );

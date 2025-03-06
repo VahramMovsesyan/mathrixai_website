@@ -3,6 +3,7 @@ import { Button, Container, Stack, TextField } from "@mui/material";
 import { LoadingButton } from "@mui/lab";
 import moment from "moment";
 import { Add, Edit } from "@mui/icons-material";
+import { useNavigate } from "react-router-dom";
 
 import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { blogsModel } from "src/entities/blogs";
@@ -10,9 +11,11 @@ import { modalModel } from "src/entities/modal";
 import { BlogType, ModalIDs } from "src/shared/config";
 import { DatePicker, Dropzone } from "src/shared/ui";
 import { TagsAutocomplete } from "src/features/tagsAutocomplete";
+import { RoutePaths } from "src/app/model";
 
 export const AddBlogPage: React.FC = () => {
   const dispatch = useAppDispatch();
+  const navigate = useNavigate();
 
   const { title, description, date, section, tags } = useAppSelector(
     blogsModel.selectors.selectNewBlog,
@@ -24,6 +27,7 @@ export const AddBlogPage: React.FC = () => {
 
   const handleAddBlog = () => {
     dispatch(blogsModel.thunks.createBlog());
+    navigate(RoutePaths.ADMIN);
   };
 
   const handleCreateSection = () => {

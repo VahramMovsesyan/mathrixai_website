@@ -8,10 +8,10 @@ import { RootState } from "src/app/model/store";
 export const getCareers = createAsyncThunk<CareerType[]>(
   "careers/getCareers",
   async () => {
-    const response = await handleFetch<undefined, { success: CareerType[] }>(
-      endPoints.careers,
-      "GET",
-    );
+    const response = await handleFetch<undefined, { success: CareerType[] }>({
+      url: endPoints.careers,
+      method: "GET",
+    });
 
     return response.success;
   },
@@ -23,11 +23,11 @@ export const createCareer = createAsyncThunk<CareerType[]>(
     const state = getState() as RootState;
     const newCareer = state.careers.newCareer;
 
-    const response = await handleFetch<CareerType, { success: CareerType[] }>(
-      endPoints.careers,
-      "POST",
-      { ...newCareer },
-    );
+    const response = await handleFetch<CareerType, { success: CareerType[] }>({
+      url: endPoints.careers,
+      method: "POST",
+      data: { ...newCareer },
+    });
 
     return response.success;
   },

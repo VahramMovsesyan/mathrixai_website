@@ -28,7 +28,16 @@ export const BlogItem: React.FC<BlogItemProps> = (props) => {
       alignItems="flex-start"
       gap={1}
     >
-      <img src={blog.imagePath} alt={blog.title} width="100%" />
+      <img
+        src={blog.imagePath}
+        alt={blog.title}
+        width="100%"
+        style={{
+          aspectRatio: 2 / 1.2,
+          objectFit: "cover",
+          borderRadius: "12px",
+        }}
+      />
 
       <Typography variant="h6" fontWeight="bold">
         {blog.title}

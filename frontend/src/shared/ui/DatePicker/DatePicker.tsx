@@ -12,11 +12,19 @@ type DatePickerProps = {
   value?: Moment;
   defaultValue?: Moment;
   disabled?: boolean;
+  label?: string;
   sx?: SxProps;
 };
 
 export const DatePicker: React.FC<DatePickerProps> = (props) => {
-  const { onChange, value, defaultValue, disabled = false, sx = {} } = props;
+  const {
+    onChange,
+    value,
+    defaultValue,
+    disabled = false,
+    sx = {},
+    label = "Enter date here...",
+  } = props;
 
   const handleChange = (value: Moment) => {
     onChange(value);
@@ -25,7 +33,7 @@ export const DatePicker: React.FC<DatePickerProps> = (props) => {
   return (
     <LocalizationProvider dateAdapter={AdapterMoment}>
       <MUIDaterPicker
-        label="Enter date here..."
+        label={label}
         value={value}
         defaultValue={defaultValue}
         onChange={handleChange}

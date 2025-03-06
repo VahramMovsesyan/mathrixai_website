@@ -21,10 +21,14 @@ export const login = createAsyncThunk<
       remember: boolean;
     },
     { success: string; error: { email: string; password: string } }
-  >(`${endPoints.auth}login/`, "POST", {
-    email,
-    password,
-    remember,
+  >({
+    url: `${endPoints.auth}login/`,
+    method: "POST",
+    data: {
+      email,
+      password,
+      remember,
+    },
   });
 
   if (response && response.error) {
@@ -42,7 +46,7 @@ export const getProtectedData = createAsyncThunk<string>(
       {
         success: string;
       }
-    >(`${endPoints.auth}protected/`, "GET");
+    >({ url: `${endPoints.auth}protected/`, method: "GET" });
 
     return response.success;
   },

@@ -8,10 +8,11 @@ import { RootState } from "src/app/model/store";
 export const getBlogs = createAsyncThunk<BlogType[]>(
   "blogs/getBlogs",
   async () => {
-    const response = await handleFetch<undefined, { success: BlogType[] }>(
-      endPoints.blogs,
-      "GET",
-    );
+    const response = await handleFetch<undefined, { success: BlogType[] }>({
+      url: endPoints.blogs,
+      method: "GET",
+      headers: { "Content-Type": "multipart/form-data" },
+    });
 
     return response.success;
   },
@@ -32,10 +33,11 @@ export const createBlog = createAsyncThunk<BlogType>(
 
     if (newBlog.image) formData.append("image", newBlog.image);
 
-    return await handleFetch<FormData, BlogType>(
-      endPoints.blogs,
-      "POST",
-      formData,
-    );
+    return await handleFetch<FormData, BlogType>({
+      url: endPoints.blogs,
+      method: "POST",
+      data: formData,
+      headers: { "Content-Type": "multipart/form-data" },
+    });
   },
 );

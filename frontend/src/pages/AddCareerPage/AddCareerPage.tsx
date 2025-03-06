@@ -1,14 +1,19 @@
 import React from "react";
 import { Container, Stack, TextField } from "@mui/material";
 import { LoadingButton } from "@mui/lab";
+import moment from "moment/moment";
+import { useNavigate } from "react-router-dom";
 
 import { useAppDispatch, useAppSelector } from "src/shared/hooks";
 import { careersModel } from "src/entities/careers";
 import { EmploymentsSelect } from "src/features";
 import { CareerType } from "src/shared/config";
+import { DatePicker } from "src/shared/ui";
+import { RoutePaths } from "src/app/model";
 
 export const AddCareerPage: React.FC = () => {
   const dispatch = useAppDispatch();
+  const navigate = useNavigate();
 
   const { title, responsibilities, requirements, location, deadline } =
     useAppSelector(careersModel.selectors.selectNewCareer);
@@ -19,6 +24,7 @@ export const AddCareerPage: React.FC = () => {
 
   const handleAddCareer = () => {
     dispatch(careersModel.thunks.createCareer());
+    navigate(RoutePaths.ADMIN);
   };
 
   return (
@@ -84,11 +90,13 @@ export const AddCareerPage: React.FC = () => {
           onChange={(event) => handleChange({ location: event.target.value })}
         />
 
-        <TextField
-          size="small"
+        <DatePicker
+          value={moment(deadline)}
+          onChange={(value) =>
+            handleChange({ deadline: value.format("MMMM dd, yyyy") })
+          }
           label="Deadline"
-          value={deadline}
-          onChange={(event) => handleChange({ deadline: event.target.value })}
+          sx={{ width: 1 }}
         />
 
         <LoadingButton
