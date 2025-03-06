@@ -1,6 +1,6 @@
-import { createTheme } from "@mui/material";
+import { createTheme, responsiveFontSizes } from "@mui/material";
 
-export const theme = createTheme({
+export let theme = createTheme({
   typography: {
     fontFamily: "Sparkasse, Arial, sans-serif",
   },
@@ -22,3 +22,5 @@ export const theme = createTheme({
     },
   },
 });
+
+theme = responsiveFontSizes(theme);

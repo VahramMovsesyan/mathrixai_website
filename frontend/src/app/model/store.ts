@@ -6,6 +6,7 @@ import careersReducer from "src/entities/careers/model/careersSlice";
 import blogsReducer from "src/entities/blogs/model/blogsSlice";
 import contactReducer from "src/entities/contact/model/contactSlice";
 import modalReducer from "src/entities/modal/model/modalSlice";
+import authReducer from "src/entities/auth/model/authSlice";
 
 const appReducer = combineReducers({
   locales: localesReducer,
@@ -13,6 +14,7 @@ const appReducer = combineReducers({
   blogs: blogsReducer,
   contact: contactReducer,
   modal: modalReducer,
+  auth: authReducer,
 });
 
 const rootReducer = (

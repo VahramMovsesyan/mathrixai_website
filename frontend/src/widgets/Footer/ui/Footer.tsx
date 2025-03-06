@@ -23,6 +23,10 @@ export const Footer: React.FC = () => {
       padding={4}
       borderRadius={2}
       sx={{
+        height: {
+          sm: 300,
+          xs: 350,
+        },
         backgroundImage: `url(${mapImage})`,
         backgroundRepeat: "no-repeat",
         backgroundSize: "contain",
@@ -37,10 +41,16 @@ export const Footer: React.FC = () => {
         direction="row"
         justifyContent="center"
         alignItems="flex-start"
-        spacing={12}
+        gap={12}
+        sx={{
+          gap: {
+            sm: 12,
+            xs: 1,
+          },
+        }}
       >
         <Stack direction="column" spacing={1}>
-          <Typography color={blueGrey[50]} variant="h6">
+          <Typography color={blueGrey[50]} variant="h6" sx={{}}>
             Pages
           </Typography>
           <MuiLink
@@ -126,7 +136,16 @@ export const Footer: React.FC = () => {
             Follow us
           </Typography>
 
-          <Stack direction="row" spacing={1}>
+          <Stack
+            direction="row"
+            gap={1}
+            sx={{
+              gap: {
+                sm: 1,
+                xs: 0,
+              },
+            }}
+          >
             {mediaLinksData.map((linkData) => (
               <IconButton
                 key={linkData.link}
@@ -145,6 +164,10 @@ export const Footer: React.FC = () => {
         variant="subtitle2"
         color="info"
         sx={{
+          fontSize: {
+            sm: "0.875rem",
+            xs: "0.75rem",
+          },
           cursor: "pointer",
         }}
       >

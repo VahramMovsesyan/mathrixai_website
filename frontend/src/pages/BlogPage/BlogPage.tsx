@@ -31,6 +31,12 @@ export const BlogPage: React.FC = () => {
             alignItems="flex-start"
             spacing={2}
             zIndex={99}
+            sx={{
+              alignItems: {
+                xs: "center",
+                sm: "flex-start",
+              },
+            }}
           >
             <Typography
               variant="h1"
@@ -48,23 +54,38 @@ export const BlogPage: React.FC = () => {
               textAlign="start"
               textTransform="uppercase"
               whiteSpace="pre-wrap"
+              sx={{
+                textAlign: {
+                  xs: "center",
+                  sm: "start",
+                },
+              }}
             >
               Calendar of MathrixAI {"\n"}Major Upcoming Events {"\n"}2025
             </Typography>
           </Stack>
 
-          <LottieIcon
-            icon={LottieIconNames.BLOG}
-            autoPlay
-            loop
-            style={{
-              position: "absolute",
-              height: "calc(100% - 180px)",
-              transform: "translateX(150px)",
-              top: 0,
-              right: 0,
+          <Stack
+            sx={{
+              display: {
+                xs: "none",
+                sm: "flex",
+              },
             }}
-          />
+          >
+            <LottieIcon
+              icon={LottieIconNames.BLOG}
+              autoPlay
+              loop
+              style={{
+                position: "absolute",
+                height: "calc(100% - 180px)",
+                transform: "translateX(150px)",
+                top: 0,
+                right: 0,
+              }}
+            />
+          </Stack>
         </>
       }
     >

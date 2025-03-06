@@ -30,6 +30,12 @@ export const CareerPage: React.FC = () => {
             alignItems="flex-start"
             spacing={2}
             zIndex={99}
+            sx={{
+              alignItems: {
+                xs: "center",
+                sm: "flex-start",
+              },
+            }}
           >
             <Typography
               variant="h1"
@@ -54,18 +60,27 @@ export const CareerPage: React.FC = () => {
             </Button>
           </Stack>
 
-          <LottieIcon
-            icon={LottieIconNames.CAREER}
-            autoPlay
-            loop
-            style={{
-              position: "absolute",
-              height: "calc(100% - 180px)",
-              transform: "translateX(150px)",
-              top: 0,
-              right: 0,
+          <Stack
+            sx={{
+              display: {
+                xs: "none",
+                sm: "flex",
+              },
             }}
-          />
+          >
+            <LottieIcon
+              icon={LottieIconNames.CAREER}
+              autoPlay
+              loop
+              style={{
+                position: "absolute",
+                height: "calc(100% - 180px)",
+                transform: "translateX(150px)",
+                top: 0,
+                right: 0,
+              }}
+            />
+          </Stack>
         </>
       }
     >

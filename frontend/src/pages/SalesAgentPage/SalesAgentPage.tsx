@@ -2,9 +2,8 @@ import React from "react";
 import { Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
-import { LottieIcon, PageContainer } from "src/shared/ui";
+import { LottieIcon, PageContainer, Card } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
-import { ProductCard } from "src/widgets/ProductCard";
 import sales_agent from "src/shared/assets/sales_agent.png";
 
 export const SalesAgentPage: React.FC = () => {
@@ -66,17 +65,17 @@ export const SalesAgentPage: React.FC = () => {
         justifyContent="center"
         maxWidth="lg"
       >
-        <ProductCard
+        <Card
           icon={LottieIconNames.DOCUMENT}
           title="Data Gathering & Discovery"
           content="An advanced web scraper optimized for rapid retrieval and analysis, based on Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) technology, to efficiently gather product data and find services."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.LAYERS}
           title="Event Monitoring"
           content="Automatically track and summarize critical web events, from local happenings to weather forecasts, keeping you effortlessly informed by enriching your dataset with timely and relevant information."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.BAR_CHARTS}
           title="Boost Strategic Decisions"
           content="Gain actionable insights for your post-AI-driven analytics based on our Scraper agent’s efficient data representation, enabling informed strategic decisions and enhancing your competitive advantage exponentially."

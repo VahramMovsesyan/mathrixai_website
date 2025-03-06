@@ -2,9 +2,8 @@ import React from "react";
 import { Button, Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
-import { LottieIcon, PageContainer } from "src/shared/ui";
+import { LottieIcon, PageContainer, Card } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
-import { ProductCard } from "src/widgets/ProductCard";
 
 export const DynamicPricingPage: React.FC = () => {
   return (
@@ -65,17 +64,17 @@ export const DynamicPricingPage: React.FC = () => {
         justifyContent="center"
         maxWidth="lg"
       >
-        <ProductCard
+        <Card
           icon={LottieIconNames.DYNAMIC_PRICING}
           title="Pricing Optimization"
           content="A powerful toolkit for optimizing the pricing of outdoor advertisements. It analyzes pricing data patterns to determine the most optimal pricing strategy, resulting in your increased revenue."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.LOCATION}
           title="Location Optimization"
           content="The toolkit allows you to identify high-potential, previously undiscovered locations for new outdoor banners, further increasing your revenue."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.CIRCLE}
           title="Banner Optimization"
           content="The toolkit pinpoints existing banners that are not cost-effective, preventing financial losses for your company. It preserves your revenue for your company growth."

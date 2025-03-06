@@ -24,6 +24,12 @@ export const ContactPage: React.FC = () => {
             alignItems="flex-start"
             spacing={2}
             zIndex={99}
+            sx={{
+              alignItems: {
+                xs: "center",
+                sm: "flex-start",
+              },
+            }}
           >
             <Typography
               variant="h1"
@@ -44,18 +50,27 @@ export const ContactPage: React.FC = () => {
             </Typography>
           </Stack>
 
-          <LottieIcon
-            icon={LottieIconNames.CONTACT}
-            autoPlay
-            loop
-            style={{
-              position: "absolute",
-              height: "calc(100% - 180px)",
-              transform: "translateX(150px)",
-              top: 0,
-              right: 0,
+          <Stack
+            sx={{
+              display: {
+                xs: "none",
+                sm: "flex",
+              },
             }}
-          />
+          >
+            <LottieIcon
+              icon={LottieIconNames.CONTACT}
+              autoPlay
+              loop
+              style={{
+                position: "absolute",
+                height: "calc(100% - 180px)",
+                transform: "translateX(150px)",
+                top: 0,
+                right: 0,
+              }}
+            />
+          </Stack>
         </>
       }
     >
@@ -79,6 +94,16 @@ export const ContactPage: React.FC = () => {
         direction="row"
         gap={4}
         alignItems="stretch"
+        sx={{
+          alignItems: {
+            xs: "center",
+            sm: "stretch",
+          },
+          flexDirection: {
+            xs: "column",
+            sm: "row",
+          },
+        }}
       >
         <ContactCard
           image={executiveImg}

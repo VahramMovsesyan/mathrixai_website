@@ -1,4 +1,4 @@
-import React from "react";
+import React, { useEffect } from "react";
 import {
   Button,
   Card,
@@ -7,12 +7,17 @@ import {
   Stack,
   Container,
 } from "@mui/material";
-import { useNavigate } from "react-router-dom";
+import { Navigate, useNavigate } from "react-router-dom";
 
 import { RoutePaths } from "src/app/model";
+import { useAppDispatch, useAppSelector } from "src/shared/hooks";
+import { authModel } from "src/entities/auth";
 
 export const AdminPage = () => {
   const navigate = useNavigate();
+  const dispatch = useAppDispatch();
+
+  const isAuth = useAppSelector(authModel.selectors.selectIsAuth);
 
   const handleNavigateToBlog = () => {
     navigate(RoutePaths.ADD_BLOG);
@@ -21,6 +26,18 @@ export const AdminPage = () => {
   const handleNavigateToCareer = () => {
     navigate(RoutePaths.ADD_CAREER);
   };
+
+  useEffect(() => {
+    if (!isAuth) {
+      (async () => {
+        await dispatch(authModel.thunks.getProtectedData());
+      })();
+    }
+  }, [isAuth]);
+
+  if (!isAuth) {
+    return <Navigate to={RoutePaths.LOGIN} />;
+  }
 
   return (
     <Container

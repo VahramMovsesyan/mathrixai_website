@@ -4,10 +4,11 @@ export const BASE_URL = "http://localhost:5111/api/";
 export const URL_PATH = "http://mathix.ai";
 
 export const endPoints: {
-  [key in "careers" | "blogs"]: string;
+  [key in "careers" | "blogs" | "auth"]: string;
 } = {
   careers: "career/",
   blogs: "blog/",
+  auth: "auth/",
 };
 
 export const employmentLabels: Record<EmploymentTypes, string> = {

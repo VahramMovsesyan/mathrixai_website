@@ -16,6 +16,7 @@ import {
   ContactPage,
   DynamicPricingPage,
   HomePage,
+  LoginPage,
   PrivacyPolicyPage,
   ProductsPage,
   SalesAgentPage,
@@ -66,6 +67,7 @@ export const App: React.FC = () => {
           <Route element={<AboutCareerPage />} path={RoutePaths.ABOUT_CAREER} />
           <Route element={<AboutBlogPage />} path={RoutePaths.ABOUT_BLOG} />
           <Route element={<AdminPage />} path={RoutePaths.ADMIN} />
+          <Route element={<LoginPage />} path={RoutePaths.LOGIN} />
           <Route element={<AddCareerPage />} path={RoutePaths.ADD_CAREER} />
           <Route element={<AddBlogPage />} path={RoutePaths.ADD_BLOG} />
         </Routes>

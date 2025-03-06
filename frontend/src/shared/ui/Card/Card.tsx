@@ -1,7 +1,7 @@
 import React from "react";
 import {
   Button,
-  Card,
+  Card as MuiCard,
   CardActionArea,
   CardActions,
   CardContent,
@@ -14,7 +14,7 @@ import { LottieIcon } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
 import { share } from "src/shared/utils";
 
-type ProductCardProps = {
+type CardProps = {
   icon: LottieIconNames;
   title: React.ReactNode;
   content: React.ReactNode;
@@ -22,7 +22,7 @@ type ProductCardProps = {
   shareContent?: string;
 };
 
-export const ProductCard: React.FC<ProductCardProps> = (props) => {
+export const Card: React.FC<CardProps> = (props) => {
   const { title, icon, content, shareContent, moreClick } = props;
 
   const shareClick = () => {
@@ -30,7 +30,7 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
   };
 
   return (
-    <Card
+    <MuiCard
       sx={{
         flex: 1,
         display: "flex",
@@ -84,6 +84,6 @@ export const ProductCard: React.FC<ProductCardProps> = (props) => {
           </Button>
         )}
       </CardActions>
-    </Card>
+    </MuiCard>
   );
 };

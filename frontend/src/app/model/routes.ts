@@ -11,8 +11,9 @@ export enum RoutePaths {
   SALES_AGENT = "/products/sales_agent",
   ABOUT_CAREER = "/career/:careerId",
   ABOUT_BLOG = "/blog/:blogId",
-  ADMIN = "/d1388814-a99c-44c0-a5da-f070efda9705",
-  ADD_CAREER = "/d1388814-a99c-44c0-a5da-f070efda9705/career",
-  ADD_BLOG = "/d1388814-a99c-44c0-a5da-f070efda9705/blog",
+  ADMIN = "/admin",
+  LOGIN = "/login",
+  ADD_CAREER = "/admin/career",
+  ADD_BLOG = "/admin/blog",
   PRIVACY_POLICY = "/privacy_policy",
 }

@@ -11,6 +11,7 @@ export const PartnersMarquee: React.FC = () => {
         padding: "12px 0",
         flexShrink: 0,
         overflowY: "hidden",
+        maxHeight: "90px",
       }}
       gradient
       gradientColor="#fafafa"
@@ -27,6 +28,7 @@ export const PartnersMarquee: React.FC = () => {
               objectFit: "contain",
               mixBlendMode: "multiply",
               margin: "0 32px",
+              maxHeight: "50px",
             }}
           />
         );
