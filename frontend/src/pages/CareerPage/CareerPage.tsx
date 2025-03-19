@@ -1,12 +1,22 @@
-import React from "react";
+import React, { useLayoutEffect } from "react";
 import { Button, Divider, Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
 import { LottieIcon, PageContainer } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
 import { VacancyItem } from "src/widgets/VacancionItem";
+import { useAppDispatch, useAppSelector } from "src/shared/hooks";
+import { careersModel } from "src/entities/careers";
 
 export const CareerPage: React.FC = () => {
+  const dispatch = useAppDispatch();
+
+  const careers = useAppSelector(careersModel.selectors.selectCareers);
+
+  useLayoutEffect(() => {
+    dispatch(careersModel.thunks.getCareers());
+  }, []);
+
   return (
     <PageContainer
       hidden
@@ -20,6 +30,12 @@ export const CareerPage: React.FC = () => {
             alignItems="flex-start"
             spacing={2}
             zIndex={99}
+            sx={{
+              alignItems: {
+                xs: "center",
+                sm: "flex-start",
+              },
+            }}
           >
             <Typography
               variant="h1"
@@ -44,18 +60,27 @@ export const CareerPage: React.FC = () => {
             </Button>
           </Stack>
 
-          <LottieIcon
-            icon={LottieIconNames.CAREER}
-            autoPlay
-            loop
-            style={{
-              position: "absolute",
-              height: "calc(100% - 180px)",
-              transform: "translateX(150px)",
-              top: 0,
-              right: 0,
+          <Stack
+            sx={{
+              display: {
+                xs: "none",
+                sm: "flex",
+              },
             }}
-          />
+          >
+            <LottieIcon
+              icon={LottieIconNames.CAREER}
+              autoPlay
+              loop
+              style={{
+                position: "absolute",
+                height: "calc(100% - 180px)",
+                transform: "translateX(150px)",
+                top: 0,
+                right: 0,
+              }}
+            />
+          </Stack>
         </>
       }
     >
@@ -88,17 +113,12 @@ export const CareerPage: React.FC = () => {
       </Typography>
 
       <Stack width={1} direction="column" gap={2} maxWidth="lg">
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
-        <Divider component="div" />
-        <VacancyItem />
+        {careers.map((career) => (
+          <React.Fragment key={career.id}>
+            <VacancyItem career={career} />
+            <Divider component="div" />
+          </React.Fragment>
+        ))}
       </Stack>
     </PageContainer>
   );

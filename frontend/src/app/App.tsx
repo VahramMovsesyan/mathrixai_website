@@ -5,25 +5,31 @@ import { IntlProvider } from "react-intl";
 
 import { RoutePaths } from "src/app/model";
 import {
+  AboutBlogPage,
+  AboutCareerPage,
   AboutPage,
+  AddBlogPage,
+  AddCareerPage,
+  AdminPage,
   BlogPage,
   CareerPage,
   ContactPage,
   DynamicPricingPage,
   HomePage,
+  LoginPage,
+  PrivacyPolicyPage,
   ProductsPage,
   SalesAgentPage,
   SearchAgentPage,
   SicheroPage,
 } from "src/pages";
 import { useTranslations } from "src/app/hooks";
-import { generateId } from "src/shared/utils";
 
 import { theme } from "./model/theme";
 import { Dashboard } from "./ui/Dashboard";
+import { ModalWidgets } from "./ui/ModalWidgets";
 
 export const App: React.FC = () => {
-  // useInit();
   const { pathname } = useLocation();
   const { locale, messages } = useTranslations();
 
@@ -42,6 +48,10 @@ export const App: React.FC = () => {
             <Route element={<AboutPage />} path={RoutePaths.ABOUT} />
             <Route element={<ContactPage />} path={RoutePaths.CONTACT} />
             <Route element={<BlogPage />} path={RoutePaths.BLOG} />
+            <Route
+              element={<PrivacyPolicyPage />}
+              path={RoutePaths.PRIVACY_POLICY}
+            />
             <Route element={<SicheroPage />} path={RoutePaths.SICHERO} />
             <Route
               element={<SearchAgentPage />}
@@ -53,7 +63,16 @@ export const App: React.FC = () => {
             />
             <Route element={<SalesAgentPage />} path={RoutePaths.SALES_AGENT} />
           </Route>
+
+          <Route element={<AboutCareerPage />} path={RoutePaths.ABOUT_CAREER} />
+          <Route element={<AboutBlogPage />} path={RoutePaths.ABOUT_BLOG} />
+          <Route element={<AdminPage />} path={RoutePaths.ADMIN} />
+          <Route element={<LoginPage />} path={RoutePaths.LOGIN} />
+          <Route element={<AddCareerPage />} path={RoutePaths.ADD_CAREER} />
+          <Route element={<AddBlogPage />} path={RoutePaths.ADD_BLOG} />
         </Routes>
+
+        <ModalWidgets />
       </ThemeProvider>
     </IntlProvider>
   );

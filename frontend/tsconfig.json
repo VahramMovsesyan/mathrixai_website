@@ -11,8 +11,6 @@
     "resolveJsonModule": true,
     "noImplicitAny": true,
     "sourceMap": true,
-    "skipDefaultLibCheck": true,
-    "skipLibCheck": true,
   },
   "includes": ["./src/externals.d.ts"],
   "include": ["src","src/**/*.ts", "src/**/*.tsx"],

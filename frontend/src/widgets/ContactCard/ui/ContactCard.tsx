@@ -10,7 +10,7 @@ import {
 import { blueGrey } from "@mui/material/colors";
 import { Phone } from "@mui/icons-material";
 
-type ProductCardProps = {
+type ContactCardProps = {
   image: string;
   fullName: string;
   position: string;
@@ -19,13 +19,14 @@ type ProductCardProps = {
   linkedinURL: string;
 };
 
-export const ContactCard: React.FC<ProductCardProps> = (props) => {
+export const ContactCard: React.FC<ContactCardProps> = (props) => {
   const { image, fullName, position, phoneNumber, email, linkedinURL } = props;
 
   return (
     <Card
       sx={{
         flex: 1,
+        minWidth: 0.3,
         display: "flex",
         flexDirection: "column",
         alignItems: "center",

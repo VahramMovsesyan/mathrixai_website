@@ -4,7 +4,7 @@ import { blueGrey } from "@mui/material/colors";
 
 import { GoogleMap } from "src/features";
 
-import { ContactForm } from "../ui/ContactForm/ContactForm";
+import { ContactForm } from "./ContactForm/ContactForm";
 
 export const ContactWidget: React.FC = () => {
   return (
@@ -23,7 +23,20 @@ export const ContactWidget: React.FC = () => {
       >
         Contact us
       </Typography>
-      <Stack width={1} direction="row" gap={4}>
+      <Stack
+        width={1}
+        direction="row"
+        gap={4}
+        sx={{
+          alignItems: {
+            xs: "center",
+          },
+          flexDirection: {
+            xs: "column",
+            md: "row",
+          },
+        }}
+      >
         <GoogleMap />
         <ContactForm />
       </Stack>

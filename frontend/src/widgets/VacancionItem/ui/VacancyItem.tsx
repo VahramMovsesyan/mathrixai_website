@@ -1,7 +1,26 @@
 import React from "react";
-import { Button, Divider, Stack, Typography } from "@mui/material";
+import { Button, Stack, Typography } from "@mui/material";
+import { useNavigate } from "react-router-dom";
 
-export const VacancyItem: React.FC = () => {
+import { CareerType } from "src/shared/config";
+import { RoutePaths } from "src/app/model";
+import { employmentLabels } from "src/shared/model";
+
+type VacancyItemProps = {
+  career: CareerType;
+};
+
+export const VacancyItem: React.FC<VacancyItemProps> = (props) => {
+  const { career } = props;
+
+  const navigate = useNavigate();
+
+  const handleApply = () => {
+    const path = `${RoutePaths.CAREER}/${career.id}`;
+
+    navigate(path);
+  };
+
   return (
     <Stack
       width={1}
@@ -9,9 +28,22 @@ export const VacancyItem: React.FC = () => {
       justifyContent="space-between"
       alignItems="center"
     >
-      <Typography>Procurement Specialist</Typography>
+      <Stack direction="column">
+        <Typography variant="h6" fontWeight="bold" color="primary.dark">
+          {career.title}
+        </Typography>
 
-      <Button variant="contained" size="small" color="primary">
+        <Typography variant="caption">
+          {employmentLabels[career.employmentType]}, {career.location}
+        </Typography>
+      </Stack>
+
+      <Button
+        variant="contained"
+        size="small"
+        color="primary"
+        onClick={handleApply}
+      >
         Apply now
       </Button>
     </Stack>

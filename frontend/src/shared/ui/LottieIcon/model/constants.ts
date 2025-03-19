@@ -22,6 +22,7 @@ import sales_agent_page from "./icons/sales_agent_page.json";
 import document from "./icons/document.json";
 import layers from "./icons/layers.json";
 import bar_charts from "./icons/bar_charts.json";
+import privacy_policy_page from "./icons/privacy_policy_page.json";
 
 export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.CIRCULAR_GRADIENT]: circular_gradient,
@@ -46,4 +47,5 @@ export const icons: Record<LottieIconNames, unknown> = {
   [LottieIconNames.DOCUMENT]: document,
   [LottieIconNames.LAYERS]: layers,
   [LottieIconNames.BAR_CHARTS]: bar_charts,
+  [LottieIconNames.PRIVACY_POLICY]: privacy_policy_page,
 };

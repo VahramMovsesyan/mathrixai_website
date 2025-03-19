@@ -1,13 +1,20 @@
-import { Method } from "axios";
+import { Method, RawAxiosRequestHeaders } from "axios";
 
 import { axiosInstance } from "../model";
 
-export const handleFetch = async <T>(url: string, method: Method, data?: T) => {
+export const handleFetch = async <T, RT>(args: {
+  url: string;
+  method: Method;
+  data?: T;
+  headers?: RawAxiosRequestHeaders;
+}): Promise<RT> => {
+  const { method, url, headers, data } = args;
   try {
     const response = await axiosInstance({
       method,
       url,
       data,
+      headers,
     });
     if (response.data) {
       return response.data;
@@ -17,6 +24,6 @@ export const handleFetch = async <T>(url: string, method: Method, data?: T) => {
       return error?.response?.data;
     }
 
-    return error;
+    throw new Error(error);
   }
 };

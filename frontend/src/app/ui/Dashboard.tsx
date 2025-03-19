@@ -24,7 +24,7 @@ export const Dashboard: React.FC = () => {
 
       <Outlet />
 
-      <Stack width={1} direction="row" maxWidth="lg">
+      <Stack width={1} direction="row" paddingX={3}>
         <ContactWidget />
       </Stack>
 

@@ -1,20 +1,23 @@
 @font-face {
-  font-family: 'Montserratarm';
-  src: url('./fonts/Montserratarm-Bold.otf');
-  font-weight: 900;
-}
-@font-face {
-  font-family: 'Montserratarm';
-  src: url('./fonts/Montserratarm-SemiBold.otf');
+  font-family: 'Sparkasse';
+  src: url('../../../public/fonts/Sparkasse_web_Bd.woff') format('woff');
   font-weight: 700;
 }
+
 @font-face {
-  font-family: 'Montserratarm';
-  src: url('./fonts/Montserratarm-Light.otf');
+  font-family: 'Sparkasse';
+  src: url('../../../public/fonts/Sparkasse_web_Md.woff') format('woff');
+  font-weight: 500;
+}
+
+@font-face {
+  font-family: 'Sparkasse';
+  src: url('../../../public/fonts/Sparkasse_web_Rg.woff') format('woff');
   font-weight: 400;
 }
+
 @font-face {
-  font-family: 'Montserratarm';
-  src: url('./fonts/Montserratarm-ExtraLight.otf');
+  font-family: 'Sparkasse';
+  src: url('../../../public/fonts/Sparkasse_web_Lt.woff') format('woff');
   font-weight: 300;
 }

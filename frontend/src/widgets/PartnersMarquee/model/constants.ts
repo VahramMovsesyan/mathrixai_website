@@ -3,7 +3,6 @@ import partner2 from "src/shared/assets/partners1/partner2.svg";
 import partner3 from "src/shared/assets/partners1/partner3.png";
 import partner4 from "src/shared/assets/partners1/partner4.png";
 import partner5 from "src/shared/assets/partners1/partner5.svg";
-// @ts-ignore
 import partner6 from "src/shared/assets/partners1/partner6.webp";
 import partner7 from "src/shared/assets/partners1/partner7.svg";
 import partner8 from "src/shared/assets/partners1/partner8.svg";

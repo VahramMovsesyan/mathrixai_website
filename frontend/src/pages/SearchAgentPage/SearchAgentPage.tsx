@@ -2,9 +2,8 @@ import React from "react";
 import { Button, Stack, Typography } from "@mui/material";
 import { blueGrey, grey } from "@mui/material/colors";
 
-import { LottieIcon, PageContainer } from "src/shared/ui";
+import { LottieIcon, PageContainer, Card } from "src/shared/ui";
 import { LottieIconNames } from "src/shared/config";
-import { ProductCard } from "src/widgets/ProductCard";
 import search_agent1 from "src/shared/assets/search_agent/search_agent1.png";
 import search_agent2 from "src/shared/assets/search_agent/search_agent2.png";
 
@@ -71,17 +70,17 @@ export const SearchAgentPage: React.FC = () => {
         justifyContent="center"
         maxWidth="lg"
       >
-        <ProductCard
+        <Card
           icon={LottieIconNames.SEARCH_AGENT}
           title="Conversational Search"
           content="By simply describing the product, our search engine utilizes modern Large Language Models (LLMs) and Retrieval-Augmented Generation (RAG) methods, to accurately identify and present the desired product to you."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.TROLLEY}
           title="Enhanced Shopping"
           content="The advanced search engine designed will enhance the shopping experience, especially when the user is unsure of the exact name of the product they’re looking for."
         />
-        <ProductCard
+        <Card
           icon={LottieIconNames.COINS}
           title="Product Discovery"
           content="This integration of cutting-edge search agent ensures effective optimization of your product discovery, making shopping efficient and satisfying."

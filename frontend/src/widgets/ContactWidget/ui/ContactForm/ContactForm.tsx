@@ -1,31 +1,46 @@
-import React, { ChangeEvent, useState } from "react";
+import React, { ChangeEvent } from "react";
 import { Stack, TextField } from "@mui/material";
 import { AlternateEmail, Email, Person, Send } from "@mui/icons-material";
 import { LoadingButton } from "@mui/lab";
 
+import { contactModel } from "src/entities/contact";
+import { useAppDispatch, useAppSelector } from "src/shared/hooks";
+
 export const ContactForm = () => {
-  const [fullName, setFullName] = useState<string>("");
-  const [email, setEmail] = useState<string>("");
-  const [message, setMessage] = useState<string>("");
-  const [loading, setLoading] = useState<boolean>(false);
+  const dispatch = useAppDispatch();
+
+  const fullName = useAppSelector(contactModel.selectors.selectFullName);
+  const email = useAppSelector(contactModel.selectors.selectEmail);
+  const message = useAppSelector(contactModel.selectors.selectMessage);
+  const isLoading = useAppSelector(contactModel.selectors.selectIsLoading);
 
   const handleChangeFullName = (event: ChangeEvent<HTMLInputElement>) => {
     const newFullName = event.target.value;
-    setFullName(newFullName);
+    dispatch(contactModel.actions.changeFullName(newFullName));
   };
 
   const handleChangeEmail = (event: ChangeEvent<HTMLInputElement>) => {
     const newEmail = event.target.value;
-    setEmail(newEmail);
+    dispatch(contactModel.actions.changeEmail(newEmail));
   };
 
   const handleChangeMessage = (event: ChangeEvent<HTMLInputElement>) => {
     const newMessage = event.target.value;
-    setMessage(newMessage);
+    dispatch(contactModel.actions.changeMessage(newMessage));
   };
 
   return (
-    <Stack width={0.6} direction="column" alignItems="center" spacing={2}>
+    <Stack
+      width={0.6}
+      direction="column"
+      alignItems="center"
+      spacing={2}
+      sx={{
+        width: {
+          xs: 1,
+        },
+      }}
+    >
       <Stack width={1} direction="row" alignItems="flex-end">
         <Person color="primary" sx={{ mr: 1, my: 0.5 }} />
         <TextField
@@ -66,7 +81,7 @@ export const ContactForm = () => {
       </Stack>
 
       <LoadingButton
-        loading={loading}
+        loading={isLoading}
         size="small"
         variant="contained"
         color="primary"

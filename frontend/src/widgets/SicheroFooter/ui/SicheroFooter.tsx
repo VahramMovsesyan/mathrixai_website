@@ -5,9 +5,10 @@ import { blueGrey } from "@mui/material/colors";
 import dementia from "src/shared/assets/dementia.png";
 import parkinson from "src/shared/assets/parkinson.png";
 
-import { ProgressSection } from "../ui/ProgressSection/ProgressSection";
 import { questions } from "../model/constants";
-import { QuestionAccordion } from "../ui/QuestionAccordion/QuestionAccordion";
+
+import { ProgressSection } from "./ProgressSection/ProgressSection";
+import { QuestionAccordion } from "./QuestionAccordion/QuestionAccordion";
 
 export const SicheroFooter: React.FC = () => {
   return (
