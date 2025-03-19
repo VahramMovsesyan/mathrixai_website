@@ -1,7 +1,7 @@
 import { EmploymentTypes } from "src/shared/config";
 
 export const BASE_URL = "http://192.168.11.219:5111/api/";
-export const URL_PATH = "http://mathix.ai";
+export const URL_PATH = "https://mathrix.ai";
 
 export const endPoints: {
   [key in "careers" | "blogs" | "auth"]: string;
